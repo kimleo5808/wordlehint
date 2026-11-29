@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T05:06:05.468Z",
+  "lastUpdated": "2026-11-29T05:06:05.446Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25085,6 +25085,31 @@
         "ASESAB",
         "INCOCR",
         "SITUNO"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": 1002,
+      "editor": "Tracy Bennett",
+      "clue": "Flat and round",
+      "spangram": "DISCOGRAPHY",
+      "themeWords": [
+        "COASTER",
+        "COIN",
+        "FRISBEE",
+        "PANCAKE",
+        "PUCK",
+        "TORTILLA"
+      ],
+      "board": [
+        "CAKRIS",
+        "NPEFEB",
+        "ACOGRE",
+        "SITROA",
+        "ILLATP",
+        "UDOYHN",
+        "CPCACI",
+        "KRETSO"
       ]
     }
   ]

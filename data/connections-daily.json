@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T05:06:04.774Z",
+  "lastUpdated": "2026-11-29T05:06:04.910Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59546,6 +59546,53 @@
             "DISAPPOINT",
             "MANTICORE",
             "ZOOLOGIST"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "id": 1268,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "SELL",
+          "words": [
+            "HAWK",
+            "MOVE",
+            "PEDDLE",
+            "VEND"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "NEWSPAPER SECTIONS",
+          "words": [
+            "CITY",
+            "OPINION",
+            "SPORTS",
+            "STYLE"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "THEY HAVE EYE MASKS",
+          "words": [
+            "BANDIT",
+            "RACCOON",
+            "ROBIN",
+            "ZORRO"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "___ DIVE",
+          "words": [
+            "DUMPSTER",
+            "SCUBA",
+            "STAGE",
+            "SWAN"
           ]
         }
       ]

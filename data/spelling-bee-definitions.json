@@ -4210,6 +4210,8 @@
     "partOfSpeech": "noun"
   },
   "lentil": null,
+  "lento": null,
+  "lepton": null,
   "lethal": {
     "definition": "Any weapon that causes death.",
     "partOfSpeech": "noun"
@@ -4413,6 +4415,8 @@
   },
   "lollipop": null,
   "lollop": null,
+  "lone": null,
+  "lonely": null,
   "loofa": null,
   "loom": null,
   "loon": null,
@@ -5215,6 +5219,7 @@
   },
   "nodding": null,
   "node": null,
+  "noel": null,
   "noggin": null,
   "nohow": null,
   "noir": null,
@@ -5231,6 +5236,7 @@
   "nonce": null,
   "nonconductor": null,
   "none": null,
+  "nonet": null,
   "nonevent": null,
   "nonillion": null,
   "nonlocal": null,
@@ -5267,6 +5273,7 @@
   "notator": null,
   "notch": null,
   "notched": null,
+  "note": null,
   "noting": {
     "definition": "To notice with care; to observe; to remark; to heed.",
     "partOfSpeech": "verb"
@@ -5414,6 +5421,7 @@
   "opal": null,
   "open": null,
   "opened": null,
+  "openly": null,
   "opine": null,
   "opined": null,
   "opining": null,
@@ -5422,6 +5430,7 @@
     "definition": "A substance that has effects similar to opium.",
     "partOfSpeech": "noun"
   },
+  "opponent": null,
   "optima": {
     "definition": "The best or most favorable condition, or the greatest amount or degree possible under specific sets of comparable circumstances.",
     "partOfSpeech": "noun"
@@ -5626,6 +5635,7 @@
   "pegging": null,
   "peke": null,
   "pellet": null,
+  "peloton": null,
   "pelt": null,
   "penance": null,
   "pence": null,
@@ -5639,7 +5649,10 @@
   "penne": null,
   "penned": null,
   "penning": null,
+  "penny": null,
+  "pent": null,
   "peon": null,
+  "peony": null,
   "people": {
     "definition": "Used as plural of person; a body of human beings considered generally or collectively; a group of two or more persons.",
     "partOfSpeech": "noun"
@@ -5800,6 +5813,7 @@
   "plea": null,
   "pleb": null,
   "plebe": null,
+  "plenty": null,
   "pliant": null,
   "plie": null,
   "plied": null,
@@ -5825,6 +5839,7 @@
   "pole": null,
   "polio": null,
   "poll": null,
+  "pollen": null,
   "polo": null,
   "polyglot": null,
   "polyp": null,
@@ -5867,6 +5882,8 @@
   "port": null,
   "portray": null,
   "potato": null,
+  "potent": null,
+  "potently": null,
   "pothead": null,
   "potion": null,
   "potpie": null,
@@ -6425,6 +6442,7 @@
     "definition": "An opinion, belief, or principle that is held as absolute truth by someone or especially an organization.",
     "partOfSpeech": "noun"
   },
+  "tenon": null,
   "tent": {
     "definition": "A pavilion or portable lodge consisting of skins, canvas, or some strong cloth, stretched and sustained by poles, used for sheltering people from the weather.",
     "partOfSpeech": "noun"
@@ -6434,6 +6452,7 @@
     "partOfSpeech": "noun"
   },
   "tenting": null,
+  "tentpole": null,
   "tepee": null,
   "tepid": null,
   "text": null,
@@ -6650,6 +6669,7 @@
     "definition": "Petroica macrocephala, the miromiro or New Zealand tit, a bird of the Petroicidae (Australasian robin) family.",
     "partOfSpeech": "noun"
   },
+  "tone": null,
   "tong": {
     "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
     "partOfSpeech": "noun"
@@ -6663,6 +6683,8 @@
     "definition": "To give a particular tone to",
     "partOfSpeech": "verb"
   },
+  "tonne": null,
+  "tony": null,
   "tool": {
     "definition": "A mechanical device intended to make a task easier.",
     "partOfSpeech": "noun"
