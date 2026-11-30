@@ -140,12 +140,15 @@
   "affably": null,
   "affiant": null,
   "affiliate": null,
+  "affiliation": null,
   "afflict": null,
   "afford": null,
   "affray": {
     "definition": "The act of suddenly disturbing anyone; an assault or attack.",
     "partOfSpeech": "noun"
   },
+  "afloat": null,
+  "afoot": null,
   "afro": null,
   "again": null,
   "agape": null,
@@ -232,6 +235,7 @@
   "alluded": null,
   "ally": null,
   "almanac": null,
+  "aloft": null,
   "aloha": {
     "definition": "Good wishes, love.",
     "partOfSpeech": "noun"
@@ -2836,6 +2840,7 @@
     "partOfSpeech": "adjective"
   },
   "filially": null,
+  "filiation": null,
   "fill": {
     "definition": "To occupy fully, to take up all of.",
     "partOfSpeech": "verb"
@@ -2870,6 +2875,7 @@
     "definition": "The knot or bunch of foliage, or foliated ornament, that forms the upper extremity of a pinnacle in Gothic architecture.",
     "partOfSpeech": "noun"
   },
+  "finito": null,
   "finned": null,
   "flab": {
     "definition": "Soft, loose flesh on a person's body; fat.",
@@ -2889,6 +2895,7 @@
   },
   "flap": null,
   "flat": null,
+  "flatfoot": null,
   "flauta": null,
   "flay": {
     "definition": "A fright; a scare.",
@@ -2905,6 +2912,7 @@
   "flippant": null,
   "flipped": null,
   "flit": null,
+  "float": null,
   "flood": {
     "definition": "A (usually disastrous) overflow of water from a lake or other body of water due to excessive rainfall or other input of water.",
     "partOfSpeech": "noun"
@@ -2917,6 +2925,8 @@
     "partOfSpeech": "adjective"
   },
   "floridly": null,
+  "flotation": null,
+  "flotilla": null,
   "flue": null,
   "fluff": null,
   "fluffed": null,
@@ -2936,6 +2946,7 @@
     "definition": "An act of folding.",
     "partOfSpeech": "noun"
   },
+  "foliation": null,
   "folio": null,
   "fond": {
     "definition": "To have a foolish affection for, to be fond of.",
@@ -2945,11 +2956,16 @@
     "definition": "A dish made of melted cheese, chocolate etc., or of a boiling liquid into which food can be dipped.",
     "partOfSpeech": "noun"
   },
+  "font": null,
+  "fontina": null,
   "food": {
     "definition": "Any solid substance that can be consumed by living organisms, especially by eating, in order to sustain life.",
     "partOfSpeech": "noun"
   },
   "foodie": null,
+  "fool": null,
+  "foot": null,
+  "footfall": null,
   "footie": null,
   "fora": null,
   "foray": {
@@ -3818,6 +3834,8 @@
     "partOfSpeech": "noun"
   },
   "infilled": null,
+  "inflation": null,
+  "info": null,
   "ingot": null,
   "ingrain": null,
   "ingraining": null,
@@ -4251,6 +4269,7 @@
   },
   "lifeline": null,
   "lift": null,
+  "liftoff": null,
   "ligating": null,
   "light": null,
   "lighting": null,
@@ -4397,6 +4416,7 @@
     "partOfSpeech": "adverb"
   },
   "locution": null,
+  "loft": null,
   "logic": null,
   "logo": {
     "definition": "A visual symbol or emblem that acts as a trademark or a means of identification of a company or organization.",
@@ -5238,6 +5258,8 @@
   "none": null,
   "nonet": null,
   "nonevent": null,
+  "nonfat": null,
+  "nonfatal": null,
   "nonillion": null,
   "nonlocal": null,
   "nonpaid": null,
@@ -6574,6 +6596,7 @@
   "tinct": null,
   "tine": null,
   "tined": null,
+  "tinfoil": null,
   "tinge": null,
   "tingeing": null,
   "tinging": null,

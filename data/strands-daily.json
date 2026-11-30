@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T05:06:05.446Z",
+  "lastUpdated": "2026-11-30T05:06:08.090Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25110,6 +25110,32 @@
         "UDOYHN",
         "CPCACI",
         "KRETSO"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": 1003,
+      "editor": "Tracy Bennett",
+      "clue": "Let this be a lesson to you",
+      "spangram": "CLASSACT",
+      "themeWords": [
+        "COACH",
+        "EDUCATE",
+        "GUIDE",
+        "INSTRUCT",
+        "TEACH",
+        "TRAIN",
+        "TUTOR"
+      ],
+      "board": [
+        "CACNIC",
+        "HETLAO",
+        "IRATRA",
+        "NTUSCH",
+        "SCSUTO",
+        "TCUATR",
+        "ADCGID",
+        "TEETUE"
       ]
     }
   ]

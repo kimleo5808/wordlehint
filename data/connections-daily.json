@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T05:06:04.910Z",
+  "lastUpdated": "2026-11-30T05:06:07.457Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59593,6 +59593,53 @@
             "SCUBA",
             "STAGE",
             "SWAN"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "id": 1269,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "HOME ELECTRONICS",
+          "words": [
+            "DVR",
+            "PC",
+            "TABLET",
+            "TV"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+          "words": [
+            "CD",
+            "LP",
+            "SEQUIN",
+            "WASHER"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "LETTERS THAT SOUND LIKE A WORD",
+          "words": [
+            "NME",
+            "NV",
+            "QT",
+            "XL"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+          "words": [
+            "BEAN",
+            "CHI",
+            "MO",
+            "TINSEL"
           ]
         }
       ]
