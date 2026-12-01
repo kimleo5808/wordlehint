@@ -24,6 +24,7 @@
     "partOfSpeech": "adverb"
   },
   "abode": null,
+  "aboil": null,
   "abort": {
     "definition": "A miscarriage; an untimely birth; an abortion.",
     "partOfSpeech": "noun"
@@ -897,6 +898,7 @@
     "definition": "A game, similar to bowls or pétanque, played on a long, narrow, dirt-covered court",
     "partOfSpeech": "noun"
   },
+  "bocci": null,
   "bode": null,
   "boded": null,
   "bodega": null,
@@ -1635,6 +1637,7 @@
     "partOfSpeech": "verb"
   },
   "codeine": null,
+  "codicil": null,
   "codon": null,
   "coed": {
     "definition": "A young woman who attends college.",
@@ -1682,6 +1685,8 @@
     "partOfSpeech": "noun"
   },
   "colleen": null,
+  "colloid": null,
+  "colloidal": null,
   "collude": {
     "definition": "To act in concert with; to conspire",
     "partOfSpeech": "verb"
@@ -2137,6 +2142,9 @@
   "devil": null,
   "deviled": null,
   "dhoti": null,
+  "diablo": null,
+  "diabolical": null,
+  "diabolo": null,
   "diacritic": null,
   "diadem": null,
   "dial": null,

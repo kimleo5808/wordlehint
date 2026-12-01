@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:06:07.457Z",
+  "lastUpdated": "2026-12-01T05:06:03.115Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59640,6 +59640,53 @@
             "CHI",
             "MO",
             "TINSEL"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "id": 1270,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "FROM THE TOP",
+          "words": [
+            "AGAIN",
+            "ANEW",
+            "ONCE MORE",
+            "OVER"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "THINGS SEEN IN A YARD",
+          "words": [
+            "BIRDBATH",
+            "HAMMOCK",
+            "HOSE",
+            "SHED"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "PARTS OF A HOT AIR BALLOON",
+          "words": [
+            "BALLOON",
+            "BASKET",
+            "BURNER",
+            "SANDBAGS"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "STARTING WITH PIECES OF LAND",
+          "words": [
+            "LOTION",
+            "PARCELLS",
+            "PLOTZ",
+            "TRACTOR"
           ]
         }
       ]

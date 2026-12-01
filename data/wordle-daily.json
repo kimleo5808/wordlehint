@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:06:06.805Z",
+  "lastUpdated": "2026-12-01T05:06:02.520Z",
   "puzzles": [
     {
       "date": "2021-06-19",
@@ -11951,6 +11951,12 @@
       "date": "2026-12-01",
       "id": 1991,
       "answer": "SAUCE",
+      "editor": "Tracy Bennett"
+    },
+    {
+      "date": "2026-12-02",
+      "id": 1992,
+      "answer": "DORKY",
       "editor": "Tracy Bennett"
     }
   ]

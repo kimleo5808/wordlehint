@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T05:06:08.885Z",
+  "lastUpdated": "2026-12-01T05:06:04.418Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68254,6 +68254,67 @@
         "offal",
         "tiff",
         "tinfoil"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-02",
+      "id": 14465,
+      "centerLetter": "i",
+      "outerLetters": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "l",
+        "o"
+      ],
+      "pangrams": [
+        "diabolical"
+      ],
+      "answers": [
+        "abaci",
+        "aboil",
+        "acacia",
+        "acai",
+        "acid",
+        "acidic",
+        "aioli",
+        "alibi",
+        "bacilli",
+        "bail",
+        "biblical",
+        "bilabial",
+        "bill",
+        "bocci",
+        "boil",
+        "calico",
+        "ciao",
+        "cicada",
+        "cilia",
+        "cocci",
+        "codicil",
+        "coil",
+        "colic",
+        "colloid",
+        "colloidal",
+        "diablo",
+        "diabolical",
+        "diabolo",
+        "dial",
+        "dildo",
+        "dill",
+        "idol",
+        "iliac",
+        "labia",
+        "labial",
+        "laic",
+        "laical",
+        "laid",
+        "libido",
+        "lilac",
+        "loci",
+        "olio"
       ],
       "editor": "Sam Ezersky"
     }
