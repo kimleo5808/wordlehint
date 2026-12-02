@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T05:06:03.115Z",
+  "lastUpdated": "2026-12-02T05:06:06.022Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59687,6 +59687,53 @@
             "PARCELLS",
             "PLOTZ",
             "TRACTOR"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": 1271,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "WAYS TO PREPARE AN EGG",
+          "words": [
+            "BOIL",
+            "DEVIL",
+            "FRY",
+            "SCRAMBLE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "KINDS OF DOGS, INFORMALLY",
+          "words": [
+            "CHOW",
+            "DOODLE",
+            "LAB",
+            "PIT"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "SEEN ON A U.S. DOLLAR BILL",
+          "words": [
+            "EAGLE",
+            "EYE",
+            "PYRAMID",
+            "WASHINGTON"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "STATE ANAGRAMS",
+          "words": [
+            "ANIME",
+            "RAN MADLY",
+            "SAW NOTHING",
+            "TAXES"
           ]
         }
       ]

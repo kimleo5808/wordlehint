@@ -91,6 +91,7 @@
   "actually": null,
   "acuity": null,
   "acyclic": null,
+  "adage": null,
   "adamant": {
     "definition": "An imaginary rock or mineral of impenetrable hardness; a name given to the diamond and other substances of extreme hardness.",
     "partOfSpeech": "noun"
@@ -157,6 +158,10 @@
     "definition": "A gelatinous material obtained from red algae, especially Gracilaria species, used as a bacterial culture medium, in electrophoresis and as a food additive.",
     "partOfSpeech": "noun"
   },
+  "agate": null,
+  "aged": null,
+  "agenda": null,
+  "agent": null,
   "aging": null,
   "agita": null,
   "agitating": null,
@@ -1926,6 +1931,7 @@
     "definition": "A man very concerned about his clothes and his appearance.",
     "partOfSpeech": "noun"
   },
+  "dang": null,
   "dapped": null,
   "darn": {
     "definition": "Euphemism of damn.",
@@ -2255,6 +2261,8 @@
   "djinni": null,
   "docent": null,
   "doctor": null,
+  "dodge": null,
+  "dodged": null,
   "dodging": null,
   "dodgy": {
     "definition": "Evasive and shifty",
@@ -2271,12 +2279,15 @@
     "partOfSpeech": "verb"
   },
   "dogbane": null,
+  "doge": null,
+  "dogged": null,
   "doggie": null,
   "dogging": null,
   "doggo": {
     "definition": "A dog.",
     "partOfSpeech": "noun"
   },
+  "doggone": null,
   "doggy": null,
   "dogie": null,
   "doily": null,
@@ -2325,6 +2336,7 @@
     "partOfSpeech": "noun"
   },
   "dory": null,
+  "dotage": null,
   "dote": null,
   "doted": null,
   "doth": null,
@@ -2500,6 +2512,7 @@
   },
   "eely": null,
   "effete": null,
+  "egad": null,
   "egged": {
     "definition": "To throw eggs at.",
     "partOfSpeech": "verb"
@@ -2508,6 +2521,7 @@
     "definition": "To throw eggs at.",
     "partOfSpeech": "verb"
   },
+  "eggnog": null,
   "eggy": null,
   "eight": {
     "definition": "The digit/figure 8.",
@@ -2631,6 +2645,8 @@
     "definition": "Someone who is hostile to, feels hatred towards, opposes the interests of, or intends injury to someone else.",
     "partOfSpeech": "noun"
   },
+  "engage": null,
+  "engaged": null,
   "engine": {
     "definition": "A large construction used in warfare, such as a battering ram, catapult etc.",
     "partOfSpeech": "noun"
@@ -3014,11 +3030,14 @@
   "funneled": null,
   "gabbed": null,
   "gabby": null,
+  "gadded": null,
+  "gadget": null,
   "gaga": {
     "definition": "Mentally senile.",
     "partOfSpeech": "adjective"
   },
   "gage": null,
+  "gagged": null,
   "gagging": null,
   "gain": null,
   "gaining": null,
@@ -3049,12 +3068,16 @@
     "partOfSpeech": "noun"
   },
   "gang": null,
+  "ganged": null,
   "ganging": null,
   "ganglia": null,
   "gangling": null,
+  "gannet": null,
   "gape": null,
   "gaping": null,
   "garaging": null,
+  "gate": null,
+  "gated": null,
   "gating": null,
   "gauging": null,
   "gaunt": null,
@@ -3084,7 +3107,9 @@
   "gent": null,
   "gentility": null,
   "gently": null,
+  "geode": null,
   "geoid": null,
+  "geotag": null,
   "getting": null,
   "ghee": {
     "definition": "A type of clarified butter used in South Asian cooking; usli ghee.",
@@ -3186,16 +3211,25 @@
     "partOfSpeech": "adjective"
   },
   "gnat": null,
+  "goad": null,
+  "goaded": null,
   "goal": {
     "definition": "A result that one is attempting to achieve.",
     "partOfSpeech": "noun"
   },
+  "goat": null,
+  "goatee": null,
+  "goateed": null,
   "gobbling": null,
   "goblin": null,
   "goby": null,
   "going": null,
+  "gonad": null,
+  "gone": null,
   "gong": null,
+  "gonged": null,
   "gonging": null,
+  "gonna": null,
   "good": {
     "definition": "(of people)",
     "partOfSpeech": "adjective"
@@ -3226,6 +3260,8 @@
     "definition": "A punk-derived subculture of people who predominantly dress in black, associated with mournful music and attitudes.",
     "partOfSpeech": "noun"
   },
+  "gotta": null,
+  "gotten": null,
   "gourd": null,
   "gout": {
     "definition": "An extremely painful inflammation of joints, especially of the big toe, caused by a metabolic defect resulting in the accumulation of uric acid in the blood and the deposition of urates around the joints.",
@@ -5060,6 +5096,7 @@
     "partOfSpeech": "pronoun"
   },
   "nadir": null,
+  "nagged": null,
   "nagging": null,
   "naiad": null,
   "naif": {
@@ -5169,6 +5206,8 @@
     "definition": "In need; poor.",
     "partOfSpeech": "adjective"
   },
+  "negate": null,
+  "negated": null,
   "negligently": null,
   "neigh": null,
   "neighing": null,
@@ -5257,6 +5296,7 @@
     "definition": "An act or instance of nominating.",
     "partOfSpeech": "noun"
   },
+  "nonagon": null,
   "nonart": {
     "definition": "That which is not art",
     "partOfSpeech": "noun"
@@ -6293,6 +6333,7 @@
   "tactile": null,
   "tactility": null,
   "tactual": null,
+  "tagged": null,
   "tagging": null,
   "tahini": null,
   "taiga": null,
@@ -6332,7 +6373,10 @@
   },
   "tandoor": null,
   "tang": null,
+  "tangent": null,
   "tangling": null,
+  "tango": null,
+  "tangoed": null,
   "tannic": {
     "definition": "Pertaining to, containing, or obtained from tannin.",
     "partOfSpeech": "adjective"
@@ -6430,6 +6474,8 @@
     "definition": "A teenager.",
     "partOfSpeech": "noun"
   },
+  "teenage": null,
+  "teenaged": null,
   "teeny": {
     "definition": "Very small; tiny.",
     "partOfSpeech": "adjective"
@@ -6671,6 +6717,9 @@
   },
   "toed": null,
   "toffee": null,
+  "toga": null,
+  "togaed": null,
+  "togged": null,
   "togging": null,
   "toggle": null,
   "toil": {
@@ -6705,6 +6754,7 @@
     "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
     "partOfSpeech": "noun"
   },
+  "tonged": null,
   "tonging": null,
   "tonguing": {
     "definition": "On a wind instrument, to articulate a note by starting the air with a tap of the tongue, as though by speaking a 'd' or 't' sound (alveolar plosive).",
@@ -6714,6 +6764,7 @@
     "definition": "To give a particular tone to",
     "partOfSpeech": "verb"
   },
+  "tonnage": null,
   "tonne": null,
   "tony": null,
   "tool": {
