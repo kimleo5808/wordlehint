@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T05:06:05.405Z",
+  "lastUpdated": "2026-12-03T05:06:03.315Z",
   "puzzles": [
     {
       "date": "2021-06-19",
@@ -11963,6 +11963,12 @@
       "date": "2026-12-03",
       "id": 1993,
       "answer": "RADAR",
+      "editor": "Tracy Bennett"
+    },
+    {
+      "date": "2026-12-04",
+      "id": 1994,
+      "answer": "FIGHT",
       "editor": "Tracy Bennett"
     }
   ]

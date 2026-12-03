@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T05:06:06.022Z",
+  "lastUpdated": "2026-12-03T05:06:03.819Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59734,6 +59734,53 @@
             "RAN MADLY",
             "SAW NOTHING",
             "TAXES"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": 1272,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "STINKY",
+          "words": [
+            "FOUL",
+            "FUNKY",
+            "RANK",
+            "RIPE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "MOVIE LISTING INFO",
+          "words": [
+            "CAST",
+            "RATING",
+            "RUNTIME",
+            "SYNOPSIS"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "TAXONOMIC RANKS",
+          "words": [
+            "CLASS",
+            "FAMILY",
+            "KINGDOM",
+            "ORDER"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "HOMOPHONES OF SLANG FOR TOILET",
+          "words": [
+            "CANNES",
+            "JAWN",
+            "LIEU",
+            "THROWN"
           ]
         }
       ]

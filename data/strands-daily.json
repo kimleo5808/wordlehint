@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T05:06:06.638Z",
+  "lastUpdated": "2026-12-03T05:06:04.365Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25186,6 +25186,30 @@
         "ORHTOW",
         "ECTDES",
         "ASETSI"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "id": 1006,
+      "editor": "Tracy Bennett",
+      "clue": "Artful storytelling",
+      "spangram": "GRAPHICNOVEL",
+      "themeWords": [
+        "CAPTION",
+        "FRAME",
+        "ILLUSTRATION",
+        "PANELS",
+        "SPLASH"
+      ],
+      "board": [
+        "NGPSSP",
+        "ORLAHA",
+        "IAPHIN",
+        "TCAFCE",
+        "PAMRNL",
+        "LLIEOS",
+        "URAOVE",
+        "STTINL"
       ]
     }
   ]
