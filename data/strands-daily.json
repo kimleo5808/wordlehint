@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T05:06:04.365Z",
+  "lastUpdated": "2026-12-04T05:06:02.842Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25210,6 +25210,32 @@
         "LLIEOS",
         "URAOVE",
         "STTINL"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "id": 1007,
+      "editor": "Tracy Bennett",
+      "clue": "Carry-all",
+      "spangram": "KEEPONTRUCKING",
+      "themeWords": [
+        "DUMP",
+        "FIRE",
+        "FOOD",
+        "GARBAGE",
+        "PANEL",
+        "PICKUP",
+        "SEMI"
+      ],
+      "board": [
+        "EDPFIR",
+        "MSUMED",
+        "IONFOO",
+        "EPTGNI",
+        "EKRUCK",
+        "PPGABP",
+        "UIERLA",
+        "KCAGEN"
       ]
     }
   ]

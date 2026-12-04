@@ -996,6 +996,11 @@
     "definition": "To kick.",
     "partOfSpeech": "verb"
   },
+  "boozing": null,
+  "boring": null,
+  "born": null,
+  "boron": null,
+  "borzoi": null,
   "both": null,
   "bottling": null,
   "bottom": null,
@@ -1005,6 +1010,7 @@
     "partOfSpeech": "noun"
   },
   "boxlike": null,
+  "bozo": null,
   "brad": {
     "definition": "A thin, small nail, with a slight projection at the top on one side instead of a head, or occasionally with a small domed head, similar to that of an escutcheon pin.",
     "partOfSpeech": "noun"
@@ -1031,11 +1037,13 @@
   "bring": null,
   "bringing": null,
   "brining": null,
+  "brio": null,
   "broad": {
     "definition": "A shallow lake, one of a number of bodies of water in eastern Norfolk and Suffolk.",
     "partOfSpeech": "noun"
   },
   "broadly": null,
+  "bronzing": null,
   "brood": {
     "definition": "The young of certain animals, especially a group of young birds or fowl hatched at one time by the same mother.",
     "partOfSpeech": "noun"
@@ -3236,6 +3244,7 @@
   "gonged": null,
   "gonging": null,
   "gonna": null,
+  "gonzo": null,
   "good": {
     "definition": "(of people)",
     "partOfSpeech": "adjective"
@@ -3253,7 +3262,9 @@
   "goon": null,
   "goop": null,
   "goopy": null,
+  "gorging": null,
   "gorgon": null,
+  "goring": null,
   "gorp": {
     "definition": "A loose mixture of dried fruit, nuts, frequently salt, and sometimes other ingredients; designed as an energy supplement for use while hiking, climbing, canoeing, etc.",
     "partOfSpeech": "noun"
@@ -3316,6 +3327,7 @@
     "partOfSpeech": "noun"
   },
   "groggy": null,
+  "groin": null,
   "groom": {
     "definition": "A man who is about to marry.",
     "partOfSpeech": "noun"
@@ -3744,6 +3756,7 @@
     "definition": "The act of igniting.",
     "partOfSpeech": "noun"
   },
+  "ignoring": null,
   "iguana": null,
   "ileum": {
     "definition": "The last, and usually the longest, division of the small intestine; the part between the jejunum and large intestine.",
@@ -3848,6 +3861,7 @@
     "partOfSpeech": "noun"
   },
   "inapt": null,
+  "inborn": null,
   "incant": {
     "definition": "To state solemnly, to chant.",
     "partOfSpeech": "verb"
@@ -3990,6 +4004,7 @@
   "iodine": null,
   "ionic": null,
   "ionization": null,
+  "ionizing": null,
   "iota": {
     "definition": "The ninth letter of the Greek alphabet.",
     "partOfSpeech": "noun"
@@ -3998,6 +4013,7 @@
     "definition": "A common, inexpensive metal, silvery grey when untarnished, that rusts, is attracted by magnets, and is used in making steel.",
     "partOfSpeech": "noun"
   },
+  "ironing": null,
   "ironman": null,
   "irritant": {
     "definition": "Any medication designed to cause irritation",
@@ -5496,6 +5512,7 @@
     "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
     "partOfSpeech": "adjective"
   },
+  "oozing": null,
   "opal": null,
   "open": null,
   "opened": null,
@@ -5534,7 +5551,9 @@
   "ordain": null,
   "organ": null,
   "orgy": null,
+  "origin": null,
   "orotund": null,
+  "orzo": null,
   "otology": null,
   "ottoman": {
     "definition": "An upholstered sofa, without arms or a back, sometimes with a compartment for storing linen, etc.",
@@ -6185,6 +6204,8 @@
     "definition": "The vocal sound made by a frog or toad.",
     "partOfSpeech": "noun"
   },
+  "ribbon": null,
+  "ribboning": null,
   "ricin": {
     "definition": "An extremely toxic protein extracted from the castor bean.",
     "partOfSpeech": "noun"
@@ -6224,6 +6245,9 @@
     "definition": "A long, loud, deep shout, as of rage or laughter, made with the mouth wide open.",
     "partOfSpeech": "noun"
   },
+  "robbing": null,
+  "robin": null,
+  "robing": null,
   "robot": {
     "definition": "A machine built to carry out some complex task or group of tasks by physically moving, especially one which can be programmed.",
     "partOfSpeech": "noun"
@@ -7412,5 +7436,6 @@
   "ziti": {
     "definition": "A type of penne pasta in the form of long smooth hollow tubes.",
     "partOfSpeech": "noun"
-  }
+  },
+  "zoning": null
 }

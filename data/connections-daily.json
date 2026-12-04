@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T05:06:03.819Z",
+  "lastUpdated": "2026-12-04T05:06:02.338Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59781,6 +59781,53 @@
             "JAWN",
             "LIEU",
             "THROWN"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "id": 1273,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "ADD PROTECTIVE MATERIAL TO",
+          "words": [
+            "CUSHION",
+            "INSULATE",
+            "LINE",
+            "PAD"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+          "words": [
+            "BUB",
+            "BUSTER",
+            "JACK",
+            "MAC"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "SPACESHIP FEATURES",
+          "words": [
+            "AIRLOCK",
+            "COCKPIT",
+            "POD",
+            "THRUSTER"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "WHAT \"MOBILE\" MIGHT REFER TO",
+          "words": [
+            "ALABAMA CITY",
+            "CALDER SCULPTURE",
+            "PHONE",
+            "PORTABLE"
           ]
         }
       ]
