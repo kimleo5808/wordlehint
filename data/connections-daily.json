@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:06:02.338Z",
+  "lastUpdated": "2026-12-05T05:06:06.456Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59828,6 +59828,53 @@
             "CALDER SCULPTURE",
             "PHONE",
             "PORTABLE"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": 1274,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "WRITTEN MESSAGE",
+          "words": [
+            "COMMUNICATION",
+            "DISPATCH",
+            "LETTER",
+            "MISSIVE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "IDENTIFYING TRAIT",
+          "words": [
+            "CALLING CARD",
+            "HALLMARK",
+            "SIGNATURE",
+            "STAMP"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "PLACES TO GET THE TEA",
+          "words": [
+            "GRAPEVINE",
+            "TABLOID",
+            "TEAPOT",
+            "WATER COOLER"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "STREET ___",
+          "words": [
+            "ADDRESS",
+            "FIGHTER",
+            "LEGAL",
+            "SMARTS"
           ]
         }
       ]

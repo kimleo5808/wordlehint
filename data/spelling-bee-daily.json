@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:06:03.503Z",
+  "lastUpdated": "2026-12-05T05:06:07.885Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68553,6 +68553,50 @@
         "robin",
         "robing",
         "zoning"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-06",
+      "id": 24192,
+      "centerLetter": "u",
+      "outerLetters": [
+        "a",
+        "d",
+        "m",
+        "o",
+        "p",
+        "r"
+      ],
+      "pangrams": [
+        "pompadour"
+      ],
+      "answers": [
+        "amour",
+        "arum",
+        "aura",
+        "aurora",
+        "dour",
+        "drum",
+        "dumdum",
+        "dump",
+        "durum",
+        "maraud",
+        "mudroom",
+        "murmur",
+        "muumuu",
+        "paramour",
+        "pompadour",
+        "pour",
+        "proud",
+        "puma",
+        "pump",
+        "pupa",
+        "purr",
+        "rumor",
+        "rump",
+        "updo",
+        "uproar"
       ],
       "editor": "Sam Ezersky"
     }

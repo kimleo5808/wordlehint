@@ -283,6 +283,7 @@
   },
   "amoral": null,
   "amorally": null,
+  "amour": null,
   "amping": null,
   "amyl": null,
   "anal": {
@@ -486,6 +487,7 @@
     "definition": "One of three yellowish-flowered Mediterranean herbs of the mustard family with flavoured leaves, often eaten in salads. Has a distinct, peppery flavor:",
     "partOfSpeech": "noun"
   },
+  "arum": null,
   "athlete": {
     "definition": "A participant in a group of sporting activities which includes track and field, road running, cross country running and racewalking.",
     "partOfSpeech": "noun"
@@ -546,6 +548,8 @@
     "partOfSpeech": "noun"
   },
   "aunt": null,
+  "aura": null,
+  "aurora": null,
   "autumn": {
     "definition": "Traditionally the third of the four seasons, when deciduous trees lose their leaves; typically regarded as being from September 24 to December 22 in parts of the Northern Hemisphere, and the months of March, April and May in the Southern Hemisphere.",
     "partOfSpeech": "noun"
@@ -2426,6 +2430,7 @@
   },
   "drugging": null,
   "druid": null,
+  "drum": null,
   "dryly": {
     "definition": "In a dry manner.",
     "partOfSpeech": "adverb"
@@ -2454,6 +2459,8 @@
   "duked": null,
   "dull": null,
   "dulled": null,
+  "dumdum": null,
+  "dump": null,
   "dune": null,
   "dung": {
     "definition": "Manure; animal excrement.",
@@ -2465,6 +2472,7 @@
   "dunning": null,
   "dunno": null,
   "during": null,
+  "durum": null,
   "duvet": null,
   "dyad": null,
   "dyed": null,
@@ -4717,6 +4725,7 @@
   },
   "mapping": null,
   "maraca": null,
+  "maraud": null,
   "marital": null,
   "marjoram": null,
   "marm": null,
@@ -5069,6 +5078,7 @@
   "motto": null,
   "much": null,
   "mucho": null,
+  "mudroom": null,
   "mule": {
     "definition": "The generally sterile male or female hybrid offspring of a male donkey and a female horse.",
     "partOfSpeech": "noun"
@@ -5087,6 +5097,7 @@
   },
   "munch": null,
   "munchkin": null,
+  "murmur": null,
   "mutant": null,
   "mute": {
     "definition": "A stopped consonant; a stop.",
@@ -5678,6 +5689,7 @@
   "pappy": null,
   "paradrop": null,
   "paragon": null,
+  "paramour": null,
   "paranoid": null,
   "paratroop": null,
   "pardon": null,
@@ -5942,6 +5954,7 @@
   "polyp": null,
   "polyphony": null,
   "pomp": null,
+  "pompadour": null,
   "pompom": null,
   "poncho": null,
   "pond": null,
@@ -6026,6 +6039,7 @@
     "partOfSpeech": "noun"
   },
   "propaganda": null,
+  "proud": null,
   "prove": {
     "definition": "To proofread.",
     "partOfSpeech": "verb"
@@ -6044,6 +6058,8 @@
   "pull": null,
   "pullet": null,
   "pulp": null,
+  "puma": null,
+  "pump": null,
   "pumpkin": null,
   "punning": null,
   "pupa": null,
@@ -6307,6 +6323,7 @@
   "ruing": null,
   "ruining": null,
   "rumor": null,
+  "rump": null,
   "rung": {
     "definition": "A crosspiece forming a step of a ladder; a round.",
     "partOfSpeech": "noun"
@@ -7120,7 +7137,9 @@
   "unto": null,
   "untuning": null,
   "upbringing": null,
+  "updo": null,
   "upping": null,
+  "uproar": null,
   "urging": null,
   "uric": {
     "definition": "Pertaining to, contained in, or obtained from urine.",

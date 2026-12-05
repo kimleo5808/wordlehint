@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T05:06:02.842Z",
+  "lastUpdated": "2026-12-05T05:06:07.080Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25236,6 +25236,30 @@
         "PPGABP",
         "UIERLA",
         "KCAGEN"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "id": 1008,
+      "editor": "Tracy Bennett",
+      "clue": "Power boost",
+      "spangram": "UPWARDMOBILITY",
+      "themeWords": [
+        "ADVANCE",
+        "ELEVATE",
+        "LIFT",
+        "PROMOTE",
+        "RECOMMEND"
+      ],
+      "board": [
+        "TOTLTI",
+        "EMFIYL",
+        "EEORBI",
+        "TLPMON",
+        "AERDDE",
+        "VWACEM",
+        "UPANOM",
+        "ADVREC"
       ]
     }
   ]
