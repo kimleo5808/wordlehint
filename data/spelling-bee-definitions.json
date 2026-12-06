@@ -292,6 +292,7 @@
   },
   "anally": null,
   "analyzed": null,
+  "anatomy": null,
   "ancho": null,
   "andiron": null,
   "android": null,
@@ -377,6 +378,8 @@
   "antifa": null,
   "antioxidant": null,
   "antitoxin": null,
+  "antonym": null,
+  "antonymy": null,
   "anvil": {
     "definition": "A heavy iron block used in the blacksmithing trade as a surface upon which metal can be struck and shaped.",
     "partOfSpeech": "noun"
@@ -5030,7 +5033,9 @@
     "partOfSpeech": "noun"
   },
   "monomial": null,
+  "mononym": null,
   "monorail": null,
+  "monotony": null,
   "mooch": null,
   "moola": {
     "definition": "Money, cash.",
@@ -5044,6 +5049,7 @@
     "definition": "Lit by moonlight.",
     "partOfSpeech": "adjective"
   },
+  "moony": null,
   "moor": null,
   "moot": {
     "definition": "A moot court.",
@@ -5523,6 +5529,7 @@
     "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
     "partOfSpeech": "adjective"
   },
+  "onyx": null,
   "oozing": null,
   "opal": null,
   "open": null,
@@ -6497,6 +6504,7 @@
   "taxation": null,
   "taxed": null,
   "taxon": null,
+  "taxonomy": null,
   "teach": {
     "definition": "To show (someone) the way; to guide, conduct; to point, indicate.",
     "partOfSpeech": "verb"

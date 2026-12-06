@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T05:06:07.885Z",
+  "lastUpdated": "2026-12-06T05:06:04.334Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68597,6 +68597,43 @@
         "rump",
         "updo",
         "uproar"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-07",
+      "id": 23572,
+      "centerLetter": "y",
+      "outerLetters": [
+        "a",
+        "m",
+        "n",
+        "o",
+        "t",
+        "x"
+      ],
+      "pangrams": [
+        "taxonomy"
+      ],
+      "answers": [
+        "anatomy",
+        "annoy",
+        "antonym",
+        "antonymy",
+        "many",
+        "mayo",
+        "mommy",
+        "mononym",
+        "monotony",
+        "moony",
+        "myna",
+        "nanny",
+        "natty",
+        "oaty",
+        "onyx",
+        "tatty",
+        "taxonomy",
+        "tony"
       ],
       "editor": "Sam Ezersky"
     }
