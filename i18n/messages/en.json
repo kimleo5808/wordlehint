@@ -14,7 +14,7 @@
           { "name": "5-Letter Word Lists", "href": "/5-letter-words" },
           { "name": "Words by Ending Letter", "href": "/5-letter-words/ending-with" },
           { "name": "Words Without Vowels", "href": "/5-letter-words/without-vowels" },
-          { "name": "Unlimited", "href": "/wordle-unlimited" },
+          { "name": "Wordle Unlimited", "href": "/wordle-unlimited" },
           { "name": "5 Letter Wordle", "href": "/5-letters" },
           { "name": "How to Play", "href": "/how-to-play-wordle" }
         ]
@@ -25,7 +25,7 @@
           { "name": "Today's Hint", "href": "/connections-hint-today" },
           { "name": "Past Answers", "href": "/connections-answers" },
           { "name": "Statistics", "href": "/connections-stats" },
-          { "name": "Unlimited", "href": "/connections-unlimited" }
+          { "name": "Connections Unlimited", "href": "/connections-unlimited" }
         ]
       },
       {
@@ -33,7 +33,7 @@
         "items": [
           { "name": "Today's Hint", "href": "/strands-hint-today" },
           { "name": "Past Answers", "href": "/strands-answers" },
-          { "name": "Unlimited", "href": "/strands-unlimited" }
+          { "name": "Strands Unlimited", "href": "/strands-unlimited" }
         ]
       },
       {
@@ -41,7 +41,7 @@
         "items": [
           { "name": "Today's Hints", "href": "/spelling-bee-hints-today" },
           { "name": "Today's Answers", "href": "/spelling-bee-answers" },
-          { "name": "Unlimited", "href": "/spelling-bee-unlimited" }
+          { "name": "Spelling Bee Unlimited", "href": "/spelling-bee-unlimited" }
         ]
       },
       {
