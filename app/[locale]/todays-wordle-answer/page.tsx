@@ -29,7 +29,7 @@ export async function generateMetadata({
   return constructMetadata({
     page: "TodaysWordleAnswer",
     title: `Today's Wordle Answer — ${dateStr}${entry ? ` (Puzzle #${entry.id})` : ""}`,
-    description: `The answer to today's Wordle (${dateStr}) with its definition, kept behind a spoiler reveal. Prefer a clue? Get today's progressive hints instead.`,
+    description: `See today's Wordle answer (${dateStr}) with its definition and difficulty rating. Prefer a clue first? Try our spoiler-free progressive hints instead.`,
     keywords: [
       "wordle answer today",
       "todays wordle answer",

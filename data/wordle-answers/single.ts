@@ -18,12 +18,14 @@ export function buildFaq(mode: AnswerMode, entry: AnswerEntry): SingleFaq[] {
       {
         question: "What is today's Wordle answer?",
         answer:
-          "Today's Wordle answer is shown at the top of this page behind a one-tap reveal, so you won't see it by accident. Click 'Reveal today's answer' whenever you're ready.",
+          `Today's Wordle answer for puzzle #${entry.id} is ${entry.answer}. You can also see its definition, difficulty rating, and links to progressive hints right on this page.`,
       },
       {
         question: "What does today's Wordle answer mean?",
         answer:
-          "Reveal the answer above to see its dictionary definition, part of speech, and an example sentence — every solution comes with its meaning.",
+          entry.definition
+            ? `${entry.answer} (${entry.partOfSpeech ?? "word"}): ${entry.definition}`
+            : `See the definition card above for the full meaning and usage of ${entry.answer}.`,
       },
       {
         question: "I don't want the answer — can I get a hint instead?",
@@ -57,7 +59,7 @@ export function buildFaq(mode: AnswerMode, entry: AnswerEntry): SingleFaq[] {
     {
       question: "What is today's Wordle answer?",
       answer:
-        "Today's answer lives on our Today's Wordle Answer page, kept behind a spoiler reveal so you only see it when you're ready.",
+        "You can see today's Wordle answer directly on our Today's Wordle Answer page, complete with its definition and difficulty rating.",
     },
     {
       question: "Where can I see every past Wordle answer?",
@@ -77,13 +79,13 @@ export function buildCopy(
       badge: "Today's Wordle Answer",
       h1: `Today's Wordle Answer — ${formattedDate}`,
       intro:
-        "Here's the answer to today's Wordle, puzzle #" +
+        "Here's the solution to today's Wordle (puzzle #" +
         entry.id +
-        ". We keep it hidden behind a one-tap reveal so you never get spoiled by accident — and every answer comes with its full definition. Prefer a nudge? Grab today's progressive hints instead.",
+        ") along with its definition and difficulty rating. Prefer a clue first? Visit our spoiler-free hints page instead.",
       evergreenHeading: "About Today's Wordle Answer",
       evergreen: [
-        "Every day, The New York Times publishes a new five-letter Wordle for players worldwide — and the answer is the same for everyone. This page is updated automatically the moment the new puzzle goes live, so you'll always find the current day's solution here, paired with what the word actually means.",
-        "We hide the answer behind a reveal button on purpose. If you landed here mid-game and only wanted to check one thing, you won't lose your streak to an accidental spoiler. And if you'd rather solve it yourself, our progressive hints walk you from a gentle category clue down to the letter pattern.",
+        "Every day, The New York Times publishes a new five-letter Wordle for players worldwide — and the answer is the same for everyone. This page updates automatically once the new puzzle goes live, pairing today's solution with its dictionary meaning and difficulty breakdown.",
+        "If you landed here looking to confirm your final guess or keep your streak alive, the answer is displayed clearly right at the top. If you'd rather solve future puzzles with a gentler nudge, try our 5-level progressive Wordle hint today page before checking the full solution.",
       ],
     };
   }

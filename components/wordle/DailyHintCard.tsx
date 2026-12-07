@@ -12,8 +12,18 @@ const LEVEL_COLORS = [
   "border-rose-500/40 bg-rose-500/10 text-rose-700 dark:text-rose-300",
 ];
 
-export default function DailyHintCard({ hints }: { hints: HintLevel[] }) {
-  const [revealed, setRevealed] = useState<Set<number>>(new Set());
+export default function DailyHintCard({
+  hints,
+  initialRevealed = [],
+  compact = false,
+}: {
+  hints: HintLevel[];
+  initialRevealed?: number[];
+  compact?: boolean;
+}) {
+  const [revealed, setRevealed] = useState<Set<number>>(
+    () => new Set(initialRevealed)
+  );
 
   const revealHint = (level: number) => {
     setRevealed((prev) => new Set(prev).add(level));
@@ -30,7 +40,7 @@ export default function DailyHintCard({ hints }: { hints: HintLevel[] }) {
         </span>
       </div>
 
-      <div className="space-y-2">
+      <div className={compact ? "space-y-2" : "space-y-2"}>
         {hints.map((hint, idx) => {
           const isRevealed = revealed.has(hint.level);
           const colorClass = LEVEL_COLORS[idx] || LEVEL_COLORS[0];
@@ -43,23 +53,28 @@ export default function DailyHintCard({ hints }: { hints: HintLevel[] }) {
               }`}
             >
               {isRevealed ? (
-                <div className="flex items-start gap-3 px-4 py-3">
-                  <span className="mt-0.5 text-lg" role="img" aria-hidden>
+                <div
+                  className={`flex items-start gap-3 ${compact ? "px-3.5 py-2.5" : "px-4 py-3"}`}
+                >
+                  <span className="mt-0.5 text-base" role="img" aria-hidden>
                     {hint.icon}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <div className="text-xs font-semibold uppercase tracking-wider opacity-70">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider opacity-75">
                       Hint {hint.level} — {hint.label}
                     </div>
-                    <p className="mt-1 text-sm font-medium leading-relaxed">
+                    <p className="mt-0.5 text-sm font-medium leading-snug">
                       {hint.hint}
                     </p>
                   </div>
                 </div>
               ) : (
                 <button
+                  type="button"
                   onClick={() => revealHint(hint.level)}
-                  className="flex w-full cursor-pointer items-center gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/50"
+                  className={`flex w-full cursor-pointer items-center gap-3 text-left transition-colors hover:bg-muted/50 ${
+                    compact ? "px-3.5 py-2.5" : "px-4 py-3"
+                  }`}
                 >
                   <Lock className="h-4 w-4 shrink-0 text-muted-foreground" />
                   <div className="min-w-0 flex-1">
@@ -67,7 +82,7 @@ export default function DailyHintCard({ hints }: { hints: HintLevel[] }) {
                       Hint {hint.level} — {hint.label}
                     </span>
                     <p className="mt-0.5 text-xs text-muted-foreground">
-                      Click to reveal
+                      Reveal clue
                     </p>
                   </div>
                   <Eye className="h-4 w-4 shrink-0 text-primary/60" />

@@ -84,12 +84,12 @@ export default function WordleRepeatsPage() {
 
   const faq: DateFaqItem[] = [
     {
-      question: "Does Wordle repeat answers?",
-      answer: `Yes. Since February 2, 2026, the New York Times has been adding previously used words back into Wordle. Through ${formatShortDate(yesterday)} there have been ${s.repeats.length} repeats — ${pct(s.share)} of the puzzles since the change. Before 2026, no answer had ever repeated.`,
+      question: "Does Wordle repeat words or answers?",
+      answer: `Yes. Since February 2, 2026, the New York Times has been adding previously used words back into Wordle. Through ${formatShortDate(yesterday)} there have been ${s.repeats.length} Wordle repeats — ${pct(s.share)} of the puzzles since the change. Before 2026, no answer had ever repeated.`,
     },
     {
       question: "When did Wordle start repeating answers?",
-      answer: `NYT announced it in Wordle Review No. 1,689 (February 1, 2026): "Starting today, we will begin adding previously run words back into play." The first repeat ran the next day.`,
+      answer: `NYT announced the start of Wordle repeats in Wordle Review No. 1,689 (February 1, 2026): "Starting today, we will begin adding previously run words back into play." The first repeat ran the next day.`,
     },
   ];
   if (first) {
@@ -101,14 +101,14 @@ export default function WordleRepeatsPage() {
   faq.push(
     {
       question: "How often does Wordle repeat a word?",
-      answer: `About ${(s.repeats.length / Math.max(1, s.puzzlesSinceFirst / 30.4)).toFixed(1)} times a month so far: ${s.repeats.length} repeats in ${s.puzzlesSinceFirst} puzzles. The shortest wait between a word's two runs has been ${s.minGap.toLocaleString("en-US")} days; the median is ${s.medianGap.toLocaleString("en-US")} days.`,
+      answer: `About ${(s.repeats.length / Math.max(1, s.puzzlesSinceFirst / 30.4)).toFixed(1)} times a month so far: ${s.repeats.length} Wordle repeats in ${s.puzzlesSinceFirst} puzzles. The shortest wait between a word's two runs has been ${s.minGap.toLocaleString("en-US")} days; the median is ${s.medianGap.toLocaleString("en-US")} days.`,
     },
     {
       question: "Has any Wordle answer been used three times?",
       answer:
         s.maxUses > 2
-          ? `Yes — at least one word has now been the answer ${s.maxUses} times.`
-          : "Not yet. Every repeated word so far has been the answer exactly twice.",
+          ? `Yes — at least one repeated Wordle word has now been the answer ${s.maxUses} times.`
+          : "Not yet. Every repeated Wordle word so far has been the answer exactly twice.",
     },
     {
       question: "Is today's Wordle a repeat?",
@@ -166,8 +166,8 @@ export default function WordleRepeatsPage() {
           <p className="mt-3 text-slate-300">
             Yes, Wordle repeats answers now. Since February 2, 2026, the New
             York Times has reused <strong className="text-white">{s.repeats.length} earlier answers</strong>{" "}
-            — {pct(s.share)} of the puzzles since the change. Every repeat is
-            listed below, and you can check any word&apos;s history.
+            — {pct(s.share)} of the puzzles since the change. Browse all Wordle
+            repeats below, or check any word&apos;s full history.
           </p>
           <p className="mt-4 font-mono text-xs text-slate-400">
             Updated <time dateTime={today}>{formatLongDate(today)}</time> ·
@@ -274,11 +274,11 @@ export default function WordleRepeatsPage() {
 
         <section className="mt-14" aria-labelledby="timeline-heading">
           <h2 id="timeline-heading" className="font-heading text-2xl font-bold text-foreground">
-            Every Repeat on One Timeline
+            Wordle Repeats Timeline
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Each arc joins a word&apos;s earlier run to its return. Hover an arc
-            to see the word.
+            Each arc joins a repeated Wordle word&apos;s earlier run to its
+            return. Hover an arc to see the word.
           </p>
           <div className="mt-5 rounded-2xl border border-border bg-card p-3 sm:p-5">
             <RepeatArcTimeline repeats={s.repeats} end={yesterday} />
@@ -287,17 +287,18 @@ export default function WordleRepeatsPage() {
 
         <section className="mt-14" aria-labelledby="origin-heading">
           <h2 id="origin-heading" className="font-heading text-2xl font-bold text-foreground">
-            Where Repeats Come From
+            Where Wordle Repeats Come From
           </h2>
           {y2021 && topYear && (
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
               <strong className="text-foreground">
                 {y2021.repeats} of the {s.repeats.length}
               </strong>{" "}
-              repeats were first used in 2021, Wordle&apos;s first half-year —
-              already {pct(y2021.repeats / Math.max(1, y2021.answersThatYear))} of
-              that year&apos;s {y2021.answersThatYear} answers have run twice. So
-              far NYT has reached back mostly to the oldest words.
+              Wordle repeats were first used in 2021, Wordle&apos;s first
+              half-year — already{" "}
+              {pct(y2021.repeats / Math.max(1, y2021.answersThatYear))} of that
+              year&apos;s {y2021.answersThatYear} answers have run twice. So far
+              NYT has reached back mostly to the oldest words.
             </p>
           )}
           <ul className="mt-4 space-y-2">
@@ -320,7 +321,7 @@ export default function WordleRepeatsPage() {
 
         <section className="mt-14" aria-labelledby="list-heading">
           <h2 id="list-heading" className="font-heading text-2xl font-bold text-foreground">
-            Every Repeated Wordle Answer
+            Full Wordle Repeats List (Every Reused Answer)
           </h2>
           <p className="mt-1 text-sm text-muted-foreground">Newest first, through yesterday.</p>
           <div className="mt-4 overflow-x-auto rounded-2xl border border-border bg-card">
@@ -362,7 +363,7 @@ export default function WordleRepeatsPage() {
 
         <section className="mt-14" aria-labelledby="guesses-heading">
           <h2 id="guesses-heading" className="font-heading text-2xl font-bold text-foreground">
-            What Repeats Mean for Your Guesses
+            What Wordle Repeats Mean for Your Guesses
           </h2>
           <div className="mt-3 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p>
@@ -373,9 +374,9 @@ export default function WordleRepeatsPage() {
               have been words that were never an answer before.
             </p>
             <p>
-              Repeats so far have also come back only after a long wait: never
-              sooner than {s.minGap.toLocaleString("en-US")} days after their
-              previous run
+              Wordle repeats so far have also come back only after a long wait:
+              never sooner than {s.minGap.toLocaleString("en-US")} days after
+              their previous run
               {s.minGap > 365
                 ? ", so no word from the past year has returned yet."
                 : "."}{" "}
@@ -394,15 +395,15 @@ export default function WordleRepeatsPage() {
 
         <section className="mt-14" aria-labelledby="method-heading">
           <h2 id="method-heading" className="font-heading text-2xl font-bold text-foreground">
-            How We Track This
+            How We Track Wordle Repeats
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
-            We store every Wordle answer from #0 (June 19, 2021) onward, taken
-            from the puzzle data NYT publishes for each day, and the page rebuilds
-            just after midnight Eastern Time. A repeat is any answer that matches
-            an earlier answer exactly. Today&apos;s puzzle is left out of the
-            lists, the statistics and the checker until tomorrow, so nothing here
-            gives today&apos;s word away.
+            We track Wordle repeats by storing every answer from #0 (June 19,
+            2021) onward, taken from the puzzle data NYT publishes each day, and
+            rebuilding just after midnight Eastern Time. A repeat is any answer
+            that matches an earlier answer exactly. Today&apos;s puzzle is left
+            out of the lists, the statistics and the checker until tomorrow, so
+            nothing here gives today&apos;s word away.
           </p>
         </section>
 

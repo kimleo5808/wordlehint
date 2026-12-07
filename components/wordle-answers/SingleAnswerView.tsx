@@ -16,7 +16,6 @@ import {
 import AnswerDefinition from "@/components/wordle/AnswerDefinition";
 import DifficultyRatingCard from "@/components/wordle/DifficultyRating";
 import { WordTiles } from "./WordTiles";
-import SpoilerCurtain from "./SpoilerCurtain";
 import AnswersFAQ from "./AnswersFAQ";
 import RelatedTools from "./RelatedTools";
 import { RELATED_TOOLS } from "@/data/wordle-answers/content";
@@ -65,7 +64,7 @@ export default function SingleAnswerView({
     ? { href: "/yesterdays-wordle-answer", label: "Yesterday's answer" }
     : { href: "/todays-wordle-answer", label: "Today's answer" };
 
-  // The block that names the solution — curtained on the today page.
+  // The block that names the solution — shown directly above the fold.
   const answerBlock = (
     <div className="space-y-6">
       <div className="rounded-2xl border border-border bg-card p-6 text-center sm:p-8">
@@ -109,33 +108,31 @@ export default function SingleAnswerView({
       />
       <JsonLd data={faqPageSchema(faqItems)} />
 
-      {/* Hero */}
-      <section className="bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 py-12 sm:py-16">
+      {/* Compact Hero */}
+      <section className="border-b border-slate-800 bg-gradient-to-b from-slate-900 to-slate-900/95 py-5 sm:py-6">
         <div className="mx-auto max-w-2xl px-4 text-center sm:px-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
-            <Calendar className="h-4 w-4" />
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+            <Calendar className="h-3.5 w-3.5" />
             {copy.badge}
           </div>
-          <h1 className="mt-5 font-heading text-3xl font-bold text-white sm:text-4xl">
+          <h1 className="mt-2.5 font-heading text-2xl font-bold tracking-tight text-white sm:text-3xl">
             {copy.h1}
           </h1>
-          <p className="mx-auto mt-4 max-w-xl text-slate-400">{copy.intro}</p>
+          <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-300 [text-wrap:balance]">
+            {copy.intro}
+          </p>
         </div>
       </section>
 
       {/* Answer */}
-      <section className="bg-background py-10">
+      <section className="bg-background py-6 sm:py-8">
         <div className="mx-auto max-w-2xl px-4 sm:px-6">
-          {isToday ? (
-            <SpoilerCurtain date={entry.date}>{answerBlock}</SpoilerCurtain>
-          ) : (
-            answerBlock
-          )}
+          {answerBlock}
 
           {/* View hints + neighbor */}
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
             <Link
-              href={`/wordle-hint/${entry.date}`}
+              href={isToday ? "/wordle-hint-today" : `/wordle-hint/${entry.date}`}
               className="group flex items-center justify-between gap-3 rounded-xl border border-border bg-card p-4 transition-colors hover:border-cta/40 hover:bg-muted/40"
             >
               <span className="text-sm font-semibold text-foreground">

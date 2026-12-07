@@ -45,9 +45,9 @@ export default function WordleStrategyContent() {
           </p>
           <ul className="ml-4 list-disc space-y-1.5">
             <li>
-              <strong className="text-foreground">Hint 1 — Category:</strong>{" "}
-              A broad clue about the word&apos;s meaning or category. Use this
-              to brainstorm possible words before your next guess.
+              <strong className="text-foreground">Hint 1 — Word Makeup:</strong>{" "}
+              Shows the part of speech, vowel and consonant count, and whether
+              any letter repeats so you can narrow down candidate patterns.
             </li>
             <li>
               <strong className="text-foreground">Hint 2 — Vowels:</strong>{" "}
@@ -98,7 +98,7 @@ export default function WordleStrategyContent() {
               Wordle Solver
             </Link>{" "}
             tool for targeted letter-pattern searches. You can also practice
-            with unlimited free games in{" "}
+            with unlimited free play in{" "}
             <Link
               href="/5-letters"
               className="font-medium text-primary hover:text-primary/80"

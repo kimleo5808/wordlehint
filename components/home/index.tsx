@@ -1,23 +1,21 @@
+import HeroWorkbench from "@/components/home/HeroWorkbench";
 import { GUIDES } from "@/data/guides";
 import { LETTER_GAMES } from "@/data/letter-games";
 import { generateHints } from "@/lib/wordle-hints";
 import { getDefinition } from "@/lib/wordle-definitions";
-import { getTodayPuzzle, getRecentPuzzles, getPuzzleCount } from "@/lib/wordle-daily";
+import { getTodayPuzzle } from "@/lib/wordle-daily";
 import {
   ArrowRight,
   BookOpen,
   CalendarDays,
   ChevronDown,
-  Eye,
   Gamepad2,
   Lightbulb,
-  Lock,
   Map,
   Puzzle,
   Shield,
-  Sparkles,
   Target,
-  TrendingUp,
+  Wrench,
   Zap,
 } from "lucide-react";
 import Link from "next/link";
@@ -52,12 +50,41 @@ const WORD_LENGTH_META: Record<number, { label: string; difficulty: string; colo
   11: { label: "Maximum", difficulty: "Extreme", color: "from-red-700 to-red-900" },
 };
 
-const HINT_COLORS = [
-  "bg-emerald-500/10 text-emerald-400 border-emerald-500/20",
-  "bg-blue-500/10 text-blue-400 border-blue-500/20",
-  "bg-violet-500/10 text-violet-400 border-violet-500/20",
-  "bg-amber-500/10 text-amber-400 border-amber-500/20",
-  "bg-rose-500/10 text-rose-400 border-rose-500/20",
+const DAILY_OTHER_GAMES = [
+  {
+    name: "Connections",
+    desc: "4 color-coded group hints",
+    href: "/connections-hint-today",
+    dot: "bg-amber-400",
+  },
+  {
+    name: "Strands",
+    desc: "Theme clue & spangram",
+    href: "/strands-hint-today",
+    dot: "bg-sky-400",
+  },
+  {
+    name: "Spelling Bee",
+    desc: "Grid, 2-letter list & pangram",
+    href: "/spelling-bee-hints-today",
+    dot: "bg-yellow-400",
+  },
+  {
+    name: "Pips",
+    desc: "Easy, Medium & Hard steps",
+    href: "/pips-hint-today",
+    dot: "bg-violet-400",
+  },
+];
+
+const QUICK_TOOLS = [
+  { name: "Wordle Solver", href: "/wordle-solver" },
+  { name: "Wordle Analyzer", href: "/wordle-analyzer" },
+  { name: "Trap Trainer", href: "/wordle-trap-trainer" },
+  { name: "Make Your Own Wordle", href: "/make-your-own-wordle" },
+  { name: "5-Letter Word Lists", href: "/5-letter-words" },
+  { name: "Wordle Repeats", href: "/wordle-repeats" },
+  { name: "Spelling Bee Solver", href: "/spelling-bee-solver" },
 ];
 
 function formatDateDisplay(dateStr: string): string {
@@ -77,171 +104,96 @@ export default async function HomeComponent() {
   const hints = todayPuzzle
     ? generateHints(todayPuzzle, getDefinition(todayPuzzle.answer)?.partOfSpeech)
     : null;
-  const recentPuzzles = getRecentPuzzles(7);
-  const puzzleCount = getPuzzleCount();
+  const formattedDate = todayPuzzle ? formatDateDisplay(todayPuzzle.date) : undefined;
 
   return (
     <div className="w-full grid-bg">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 py-16 sm:py-24">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
-          <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 border border-primary/20 px-4 py-1.5 text-sm font-medium text-primary">
-            <CalendarDays className="h-4 w-4" />
-            {t("hero.badge")}
-            {todayPuzzle && (
-              <span className="text-primary/70">
-                — {formatDateDisplay(todayPuzzle.date)}
-              </span>
-            )}
-          </div>
-          <h1 className="mt-6 font-heading text-4xl font-bold text-white sm:text-5xl lg:text-6xl">
-            {t("hero.title")}
-          </h1>
-          <p className="mt-5 text-lg text-slate-300 sm:text-xl max-w-2xl mx-auto">
-            {t("hero.subtitle")}
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link
-              href="/wordle-hint-today"
-              className="group inline-flex items-center gap-2 rounded-xl bg-cta px-7 py-3.5 text-sm font-bold text-cta-foreground shadow-lg shadow-cta/25 transition-all hover:bg-cta/90 hover:shadow-cta/30"
-            >
-              <Lightbulb className="h-4 w-4" />
-              Today&apos;s Wordle Hint
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </Link>
-            <Link
-              href="/5-letters"
-              className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-600 px-6 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-slate-500 hover:bg-slate-800"
-            >
-              {t("hero.ctaPrimary")}
-            </Link>
-            <Link
-              href="/wordle-unlimited"
-              className="inline-flex items-center gap-2 rounded-xl border-2 border-slate-600 px-6 py-3.5 text-sm font-semibold text-slate-200 transition-all hover:border-slate-500 hover:bg-slate-800"
-            >
-              <Gamepad2 className="h-4 w-4" />
-              Play Wordle Unlimited
-            </Link>
-          </div>
-
-          {/* Quick stats — dynamic */}
-          <div className="mt-12 grid grid-cols-3 gap-4 max-w-lg mx-auto">
-            {todayPuzzle ? (
-              <>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">#{todayPuzzle.id}</div>
-                  <div className="text-xs text-slate-400">Today&apos;s Puzzle</div>
-                </div>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">5</div>
-                  <div className="text-xs text-slate-400">Hints Available</div>
-                </div>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">Free</div>
-                  <div className="text-xs text-slate-400">No Spoilers</div>
-                </div>
-              </>
-            ) : (
-              <>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">{puzzleCount}+</div>
-                  <div className="text-xs text-slate-400">Daily Puzzles</div>
-                </div>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">4-11</div>
-                  <div className="text-xs text-slate-400">Word Games</div>
-                </div>
-                <div className="text-center">
-                  <div className="font-heading text-2xl font-bold text-white">Free</div>
-                  <div className="text-xs text-slate-400">No Spoilers</div>
-                </div>
-              </>
-            )}
+      {/* Compact Hero Bar — keeps core hints + playable Wordle above the fold */}
+      <section className="bg-gradient-to-b from-slate-900 to-slate-900/95 border-b border-slate-800 py-4 sm:py-5">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6">
+          <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-start">
+              <h1 className="font-heading text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-[2rem]">
+                {t("hero.title")}
+              </h1>
+              <div className="inline-flex flex-wrap items-center justify-center gap-1.5 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
+                <CalendarDays className="h-3.5 w-3.5 shrink-0" />
+                <span>{t("hero.badge")}</span>
+                {todayPuzzle && formattedDate && (
+                  <>
+                    <span className="text-primary/50">·</span>
+                    <span className="text-primary/90">
+                      Puzzle #{todayPuzzle.id} — {formattedDate}
+                    </span>
+                  </>
+                )}
+              </div>
+            </div>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300 [text-wrap:balance] lg:max-w-3xl">
+              {t("hero.subtitle")}
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Today's Wordle Hint Preview */}
-      <section className="py-10 bg-background">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <div className="rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/5 via-background to-primary/5 p-6 sm:p-8">
-            <div className="flex items-center justify-between gap-4 mb-6">
-              <div>
-                <h2 className="font-heading text-xl font-bold text-foreground sm:text-2xl">
-                  Hint for Today&apos;s Wordle
-                </h2>
-                {todayPuzzle && (
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    Puzzle #{todayPuzzle.id} — {formatDateDisplay(todayPuzzle.date)}
+      {/* Above-the-fold Core Workbench: Today's Interactive Hints + Playable 5-Letter Wordle */}
+      <section className="py-5 sm:py-6 bg-background">
+        <HeroWorkbench
+          puzzleId={todayPuzzle?.id}
+          formattedDate={formattedDate}
+          hints={hints}
+        />
+      </section>
+
+      {/* Today's Other NYT Puzzles + Popular Tools Strip */}
+      <section className="border-y border-border/70 bg-muted/25 py-6">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 className="font-heading text-sm font-bold uppercase tracking-wider text-muted-foreground">
+              More Daily NYT Puzzle Hints
+            </h2>
+            <Link
+              href="/wordle-hint"
+              className="text-xs font-semibold text-primary hover:text-primary/80 transition-colors"
+            >
+              Wordle Hint Archive →
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+            {DAILY_OTHER_GAMES.map((game) => (
+              <Link
+                key={game.href}
+                href={game.href}
+                className="group flex items-start gap-2.5 rounded-xl border border-border bg-card p-3 transition-all hover:border-primary/40 hover:shadow-sm"
+              >
+                <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${game.dot}`} />
+                <div className="min-w-0">
+                  <div className="flex items-center gap-1 text-sm font-bold text-foreground group-hover:text-primary transition-colors">
+                    {game.name}
+                    <ArrowRight className="h-3 w-3 opacity-0 -translate-x-0.5 transition-all group-hover:opacity-100 group-hover:translate-x-0" />
+                  </div>
+                  <p className="mt-0.5 text-xs text-muted-foreground line-clamp-1">
+                    {game.desc}
                   </p>
-                )}
-              </div>
-              <Link
-                href="/wordle-hint-today"
-                className="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-primary/10 px-4 py-2 text-sm font-medium text-primary transition-colors hover:bg-primary/20"
-              >
-                All 5 Hints
-                <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
-            </div>
-
-            {hints ? (
-              <div className="space-y-3">
-                {/* Hint 1 — revealed */}
-                <div className={`flex items-start gap-3 rounded-xl border p-4 ${HINT_COLORS[0]}`}>
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-500/20 text-sm font-bold">
-                    {hints[0].icon}
-                  </div>
-                  <div className="min-w-0">
-                    <div className="text-xs font-semibold uppercase tracking-wide opacity-70">
-                      Hint 1 — {hints[0].label}
-                    </div>
-                    <p className="mt-1 text-sm font-medium text-foreground">
-                      {hints[0].hint}
-                    </p>
-                  </div>
                 </div>
-
-                {/* Hints 2-5 — locked */}
-                {hints.slice(1).map((h, i) => (
-                  <div
-                    key={h.level}
-                    className="flex items-center gap-3 rounded-xl border border-border/50 bg-muted/30 p-4 opacity-60"
-                  >
-                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
-                      <Lock className="h-4 w-4" />
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">
-                        Hint {h.level} — {h.label}
-                      </div>
-                      <p className="mt-0.5 text-sm text-muted-foreground/70">
-                        Reveal on the full hints page
-                      </p>
-                    </div>
-                    <Eye className="h-4 w-4 shrink-0 text-muted-foreground/50" />
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <div className="rounded-xl border border-border bg-muted/30 p-6 text-center">
-                <Lightbulb className="mx-auto h-8 w-8 text-primary/40" />
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Today&apos;s Wordle hints are being prepared. Check back soon!
-                </p>
-              </div>
-            )}
-
-            <div className="mt-5 text-center">
-              <Link
-                href="/wordle-hint-today"
-                className="group inline-flex items-center gap-2 rounded-xl bg-cta px-6 py-3 text-sm font-bold text-cta-foreground shadow-md shadow-cta/20 transition-all hover:bg-cta/90"
-              >
-                <Lightbulb className="h-4 w-4" />
-                See All Today&apos;s Wordle Hints
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
-            </div>
+            ))}
+          </div>
+
+          <div className="mt-3.5 flex flex-wrap items-center gap-2 pt-3 border-t border-border/60">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground mr-1">
+              <Wrench className="h-3.5 w-3.5 text-primary" />
+              Tools:
+            </span>
+            {QUICK_TOOLS.map((tool) => (
+              <Link
+                key={tool.href}
+                href={tool.href}
+                className="rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+              >
+                {tool.name}
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -445,21 +397,21 @@ export default async function HomeComponent() {
             Wordle Hint Today: Your Complete Daily Guide
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Welcome to <strong className="text-foreground">WordleHint</strong> — the go-to destination for <strong className="text-foreground">today&apos;s Wordle hints</strong>, daily clues, and spoiler-free answers. Whether you need a quick <strong className="text-foreground">hint for today&apos;s Wordle</strong> or want to practice with unlimited free games, you&apos;ll find everything here.
+            Welcome to <strong className="text-foreground">WordleHint</strong> — the go-to destination for your <strong className="text-foreground">Wordle hint today</strong>, progressive clues, and spoiler-free answers. Whether you need quick <strong className="text-foreground">Wordle hints today</strong> or want unlimited free play, everything you need is right here.
           </p>
 
           <h3 className="mt-8 font-heading text-lg font-semibold text-foreground">
             What is a Wordle Hint?
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            A <strong className="text-foreground">Wordle hint</strong> is any clue that helps you guess the hidden word more efficiently. Hints range from general advice (like &ldquo;start with a vowel-rich word&rdquo;) to specific clues (like &ldquo;the answer contains E&rdquo;). On WordleHint, we provide a <strong className="text-foreground">5-level progressive hint system</strong> for the daily NYT Wordle puzzle, plus strategy guides and pattern recognition tips for every skill level.
+            A <strong className="text-foreground">Wordle hint</strong> is any clue that helps you guess the hidden word more efficiently. Hints range from general advice (like &ldquo;start with a vowel-rich word&rdquo;) to specific clues (like &ldquo;the answer contains E&rdquo;). On WordleHint, we provide a <strong className="text-foreground">5-level progressive hint system</strong> for the daily puzzle, plus strategy guides and pattern recognition tips for every skill level.
           </p>
 
           <h3 className="mt-8 font-heading text-lg font-semibold text-foreground">
-            Today&apos;s Wordle Hints: How Our Daily Clues Work
+            Wordle Hints Today: How Our 5 Clues Work
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Every day, we publish 5 progressive <strong className="text-foreground">Wordle hints</strong> for the current NYT puzzle. Each hint reveals a little more about the answer — you choose how much help you need:
+            Every day, we publish 5 progressive clues for your <strong className="text-foreground">Wordle hint today</strong>. Each tier reveals a little more about the answer so you choose how much help you need:
           </p>
           <ul className="mt-3 space-y-2">
             {[
@@ -477,9 +429,9 @@ export default async function HomeComponent() {
           </ul>
           <p className="mt-3 leading-relaxed text-muted-foreground">
             Visit our{" "}
-            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">today&apos;s Wordle hint page</Link>{" "}
-            to try the progressive clues, or browse the{" "}
-            <Link href="/wordle-hint" className="font-medium text-primary hover:text-primary/80">hint archive</Link>{" "}
+            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">Wordle hint today page</Link>{" "}
+            to see the full definition and difficulty rating, or browse the{" "}
+            <Link href="/wordle-hint" className="font-medium text-primary hover:text-primary/80">Wordle hint archive</Link>{" "}
             for past puzzles.
           </p>
 
@@ -525,19 +477,19 @@ export default async function HomeComponent() {
           </ul>
 
           <h3 className="mt-8 font-heading text-lg font-semibold text-foreground">
-            Hint for Today&apos;s Wordle: Quick Tips
+            Wordle Hint Today: Quick Solving Tips
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Need a quick <strong className="text-foreground">hint for today&apos;s Wordle</strong>? Start with CRANE or SLATE, then use your second guess to test 5 completely new characters. By guess 3, you should have enough information to narrow down the answer. If you&apos;re still stuck, our{" "}
-            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">daily Wordle hint page</Link>{" "}
+            Need a quick <strong className="text-foreground">Wordle hint today</strong>? Start with CRANE or SLATE, then use your second guess to test 5 completely new letters. By guess 3, you should have enough information to narrow down the answer. If you&apos;re still stuck, our{" "}
+            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">full Wordle hint page</Link>{" "}
             gives you 5 progressive clues — reveal only what you need.
           </p>
 
           <h3 className="mt-8 font-heading text-lg font-semibold text-foreground">
-            NYT Wordle Hint: How We Generate Daily Clues
+            NYT Wordle Hints Today: How We Build Daily Clues
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Our <strong className="text-foreground">NYT Wordle hints</strong> are generated fresh every day based on the official New York Times Wordle puzzle. We analyze the answer word and create 5 increasingly specific clues — from general word makeup all the way to a partial reveal pattern. This way, you can get exactly the level of help you need without accidentally seeing the full answer.
+            Our <strong className="text-foreground">NYT Wordle hints today</strong> are updated fresh after midnight Eastern Time to match the official puzzle. We analyze each answer word and build 5 increasingly specific clues — from word makeup all the way to a partial letter pattern — so every <strong className="text-foreground">Wordle hint</strong> helps without accidentally spoiling the answer.
           </p>
 
           <h3 className="mt-8 font-heading text-lg font-semibold text-foreground">
@@ -564,8 +516,8 @@ export default async function HomeComponent() {
             Start Playing Now
           </h3>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Ready to put these <strong className="text-foreground">Wordle hint</strong> strategies into action? Check{" "}
-            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">today&apos;s Wordle hints</Link>{" "}
+            Ready to put these <strong className="text-foreground">Wordle hint</strong> strategies into action? Check our{" "}
+            <Link href="/wordle-hint-today" className="font-medium text-primary hover:text-primary/80">Wordle hint today</Link>{" "}
             for the daily puzzle, jump into our classic{" "}
             <Link href="/5-letters" className="font-medium text-primary hover:text-primary/80">5-letter Wordle</Link>{" "}
             for unlimited practice, or explore our{" "}
@@ -582,7 +534,7 @@ export default async function HomeComponent() {
             Ready to Play?
           </h2>
           <p className="mt-3 text-primary-foreground/80">
-            Get today&apos;s Wordle hint or play unlimited free games — no account required.
+            Get your Wordle hint today or enjoy unlimited free play — no account required.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link

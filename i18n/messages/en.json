@@ -182,23 +182,23 @@
     "hero": {
       "badge": "Updated Daily",
       "title": "Wordle Hint Today",
-      "subtitle": "Get today's Wordle hints without spoilers. 5 progressive clues to help you solve the daily NYT Wordle puzzle — plus unlimited free games.",
+      "subtitle": "Get your NYT Wordle hint today without spoilers — 5 progressive clues for the daily puzzle, plus free unlimited play.",
       "ctaPrimary": "Play 5-Letter Wordle",
       "ctaSecondary": "Browse All Games",
       "countdown": ""
     },
     "features": [
       {
-        "title": "Daily Wordle Hints",
-        "description": "Get 5 progressive hints for today's Wordle — from word makeup to the full pattern. Reveal only what you need, no spoilers."
+        "title": "Wordle Hint Today",
+        "description": "Get 5 progressive clues for your Wordle hint today — from word makeup to the full pattern. Reveal only what you need, no spoilers."
       },
       {
-        "title": "Best Starting Words",
-        "description": "Learn the statistically optimal starting words like CRANE and SLATE to maximize your chances of solving in fewer guesses."
+        "title": "Top Opening Words",
+        "description": "Learn the statistically strongest opening words like CRANE and SLATE to maximize your chances of solving in fewer guesses."
       },
       {
-        "title": "Unlimited Free Games",
-        "description": "No daily limit — play as many Wordle games as you want in 4 to 11 word sizes. No account or download required."
+        "title": "Unlimited Free Play",
+        "description": "No daily limit — play as many Wordle puzzles as you want in 4 to 11 word sizes. No account or download required."
       },
       {
         "title": "Strategy Guides",
@@ -252,15 +252,15 @@
       },
       {
         "question": "What is today's Wordle hint?",
-        "answer": "We publish 5 progressive Wordle hints every day for the current NYT Wordle puzzle. Visit our Today's Hint page to see clues about word makeup, vowels, first character, last character, and the word pattern — without spoiling the full answer."
+        "answer": "Our Wordle hint today gives you 5 progressive clues for the daily NYT puzzle. Reveal word makeup, vowels, first letter, last letter, and the letter pattern one step at a time — without spoiling the full answer."
       },
       {
         "question": "Where can I find daily Wordle hints without spoilers?",
-        "answer": "WordleHint provides a 5-level hint system that lets you reveal clues one at a time. Start with a vague hint about the word's composition, and only reveal more if you're still stuck. The full answer is always hidden behind a spoiler button so you never see it accidentally."
+        "answer": "WordleHint publishes spoiler-free NYT Wordle hints today through a 5-level hint system that lets you unlock clues one at a time. Start with a light composition clue and only reveal more if you're still stuck. The full answer always stays behind a spoiler button."
       },
       {
         "question": "Does WordleHint show the Wordle answer for today?",
-        "answer": "Yes — but only if you choose to see it. Our hint page for today's Wordle includes the answer behind a clearly marked spoiler button. We recommend trying our 5 progressive hints first before revealing the full answer."
+        "answer": "Yes — but only if you choose to see it. Our Wordle hint today page includes the answer behind a clearly marked spoiler button. We recommend trying our 5 progressive clues first before revealing the full answer."
       }
     ],
     "wordGames": {
