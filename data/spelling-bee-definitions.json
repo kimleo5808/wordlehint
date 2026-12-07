@@ -801,6 +801,7 @@
     "definition": "To make numb, as by cold or anesthetic.",
     "partOfSpeech": "verb"
   },
+  "bezel": null,
   "bible": null,
   "biblical": null,
   "bibliomania": null,
@@ -837,6 +838,7 @@
   },
   "binning": null,
   "binomial": null,
+  "biome": null,
   "biotin": null,
   "bird": {
     "definition": "A member of the class of animals Aves in the phylum Chordata, characterized by being warm-blooded, having feathers and wings usually capable of flight, and laying eggs.",
@@ -939,6 +941,7 @@
   "bolt": null,
   "bolting": null,
   "bomb": null,
+  "bombe": null,
   "bonbon": {
     "definition": "A sweet, especially a small chocolate-covered candy.",
     "partOfSpeech": "noun"
@@ -1003,6 +1006,7 @@
     "definition": "To kick.",
     "partOfSpeech": "verb"
   },
+  "booze": null,
   "boozing": null,
   "boring": null,
   "born": null,
@@ -2614,6 +2618,8 @@
     "definition": "To come from a source; issue from.",
     "partOfSpeech": "verb"
   },
+  "embezzle": null,
+  "emblem": null,
   "emend": {
     "definition": "To correct and revise (text or a document).",
     "partOfSpeech": "verb"
@@ -3812,6 +3818,8 @@
     "definition": "About to happen, occur, or take place very soon, especially of something which won't last long.",
     "partOfSpeech": "adjective"
   },
+  "immobile": null,
+  "immobilize": null,
   "immoral": null,
   "immune": {
     "definition": "A person who is not susceptible to infection by a particular disease",
@@ -4991,6 +4999,8 @@
     "partOfSpeech": "noun"
   },
   "moat": null,
+  "mobile": null,
+  "mobilize": null,
   "mochi": null,
   "mogul": {
     "definition": "A rich or powerful person; a magnate.",
@@ -7464,5 +7474,6 @@
     "definition": "A type of penne pasta in the form of long smooth hollow tubes.",
     "partOfSpeech": "noun"
   },
+  "zombie": null,
   "zoning": null
 }
