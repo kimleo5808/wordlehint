@@ -13,7 +13,7 @@
           { "name": "Best Starting Words", "href": "/best-wordle-starting-words" },
           { "name": "5-Letter Word Lists", "href": "/5-letter-words" },
           { "name": "Words by Ending Letter", "href": "/5-letter-words/ending-with" },
-          { "name": "Solver", "href": "/wordle-solver" },
+          { "name": "Words Without Vowels", "href": "/5-letter-words/without-vowels" },
           { "name": "Unlimited", "href": "/wordle-unlimited" },
           { "name": "5 Letter Wordle", "href": "/5-letters" },
           { "name": "How to Play", "href": "/how-to-play-wordle" }
@@ -51,6 +51,17 @@
           { "name": "Past Answers", "href": "/pips-answers" },
           { "name": "How to Play", "href": "/how-to-play-pips" }
         ]
+      },
+      {
+        "name": "Tools",
+        "items": [
+          { "name": "Wordle Solver", "href": "/wordle-solver" },
+          { "name": "Wordle Analyzer", "href": "/wordle-analyzer" },
+          { "name": "Wordle Trap Trainer", "href": "/wordle-trap-trainer" },
+          { "name": "Make Your Own Wordle", "href": "/make-your-own-wordle" },
+          { "name": "Spelling Bee Solver", "href": "/spelling-bee-solver" },
+          { "name": "Spelling Bee Word History", "href": "/spelling-bee-word-history" }
+        ]
       }
     ]
   },
@@ -71,7 +82,11 @@
             { "href": "/best-wordle-starting-words", "name": "Best Starting Words" },
             { "href": "/5-letter-words", "name": "5-Letter Word Lists" },
             { "href": "/5-letter-words/ending-with", "name": "Words by Ending Letter" },
+            { "href": "/5-letter-words/without-vowels", "name": "Words Without Vowels" },
             { "href": "/wordle-solver", "name": "Wordle Solver" },
+            { "href": "/wordle-analyzer", "name": "Wordle Analyzer" },
+            { "href": "/wordle-trap-trainer", "name": "Wordle Trap Trainer" },
+            { "href": "/make-your-own-wordle", "name": "Make Your Own Wordle" },
             { "href": "/wordle-unlimited", "name": "Wordle Unlimited" }
           ]
         },
@@ -87,6 +102,8 @@
             { "href": "/strands-unlimited", "name": "Strands Unlimited" },
             { "href": "/spelling-bee-hints-today", "name": "Spelling Bee Hints" },
             { "href": "/spelling-bee-answers", "name": "Spelling Bee Answers" },
+            { "href": "/spelling-bee-solver", "name": "Spelling Bee Solver" },
+            { "href": "/spelling-bee-word-history", "name": "Spelling Bee Word History" },
             { "href": "/spelling-bee-unlimited", "name": "Spelling Bee Unlimited" },
             { "href": "/pips-hint-today", "name": "Pips Hints" },
             { "href": "/pips-answers", "name": "Pips Answers" },

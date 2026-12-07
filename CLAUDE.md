@@ -3,7 +3,7 @@
 > **Domain:** wordlehint.info
 > **Brand:** WordleHint
 > **Core keyword:** Wordle Hint
-> A daily word-game hint site. Wordle is the core (daily hints/answers + unlimited 4–11 letter modes), expanded with daily **Connections** and **Strands** hint/answer pages. All three share the same NYT-fetch → JSON → read-layer pipeline shape.
+> A daily word-game hint site. Wordle is the core (daily hints/answers, unlimited 4–11 letter modes, solver/analyzer/trainer/custom-challenge tools), expanded with daily **Connections**, **Strands**, **Spelling Bee**, and **Pips** hint/answer pages. All five share the same NYT-fetch → JSON → read-layer pipeline shape.
 
 ---
 
@@ -26,6 +26,7 @@
 | `pnpm dev` | Local dev server |
 | `pnpm build` | Next.js production build |
 | `pnpm lint` | ESLint 9 flat config (`eslint.config.mjs`; Next 16 removed `next lint`) |
+| `pnpm test` | Node native test runner (`scripts/tests/*.test.mjs` + `ts-loader.mjs`) covering core pure-logic modules and game reducers |
 | `pnpm deploy` | OpenNext build + deploy to Cloudflare |
 | `pnpm preview` | OpenNext local preview |
 | `pnpm seed:wordle` | Seed `data/wordle-daily.json` from scratch |
@@ -34,6 +35,7 @@
 | `pnpm seed:strands` / `pnpm update:strands` | Seed / append today's NYT Strands puzzle (`data/strands-daily.json`) |
 | `node scripts/backfill-wordle.mjs [--from] [--to]` | Fill missing Wordle dates back to #0 (skips existing; data only — creates no pages) |
 | `pnpm seed:spelling-bee` / `pnpm update:spelling-bee` | Seed/backfill (`--from`/`--to`) / append today's NYT Spelling Bee (`data/spelling-bee-daily.json`) |
+| `pnpm update:pips` | Refresh today's + prefetch tomorrow's NYT Pips (`data/pips-daily.json`; `scripts/backfill-pips.mjs` fills history) |
 | `pnpm og:images` | Generate OG share images (`scripts/generate-og-images.mjs`) |
 | `node scripts/generate-date-page-images.mjs [--static]` | Per-date OG images for the Connections/Strands date pages (runs automatically at the start of `pnpm build`; output gitignored). `--static` also redraws the committed color-fingerprint explainer |
 | `node scripts/check-future-leak.mjs` | After a build: fail if any rendered page / client chunk mentions an unreleased (prefetched) puzzle date. `--now <ISO>` simulates another moment |
@@ -46,13 +48,13 @@
 |-------|--------|
 | Home | `/` |
 | Wordle daily hints | `/wordle-hint-today`, `/wordle-hint` (archive), `/wordle-hint/[date]`, `/todays-wordle-answer`, `/yesterdays-wordle-answer`, `/wordle-answers`, `/wordle-repeats` (every reused answer since 2026-02-02 + word checker, full history) |
-| Wordle tools | `/wordle-solver`, `/wordle-unlimited`, `/best-wordle-starting-words` |
+| Wordle tools | `/wordle-solver`, `/wordle-analyzer`, `/wordle-trap-trainer`, `/make-your-own-wordle` (+ `/play`), `/wordle-unlimited`, `/best-wordle-starting-words` |
 | Letter games | `/4-letters` … `/11-letters` (one route per word length, 4–11) |
-| 5-letter word lists | `/5-letter-words` (starting-letter hub), `/5-letter-words/starting-with-[a–z]` (26 spokes), `/5-letter-words/ending-with` + `/ending-with-[a–z]` (26), `/5-letter-words/with` (contained-letter hub) + `/with-[a–z]` (26) — see the word-bank section below |
+| 5-letter word lists | `/5-letter-words` (starting-letter hub), `/5-letter-words/starting-with-[a–z]` (26 spokes), `/5-letter-words/ending-with` + `/ending-with-[a–z]` (26), `/5-letter-words/with` (contained-letter hub) + `/with-[a–z]` (26), `/5-letter-words/without-vowels` — see the word-bank section below |
 | 4/6/7-letter word lists | `/{4,6,7}-letter-words` (hubs, hand-written copy in `data/word-bank/hub-{4,6,7}.ts`) + dynamic `[spoke]` route (`starting-with-[a–z]`, SSG, `dynamicParams=false`) + `/4-letter-words/without-vowels`. Templated spokes: per-length templates (`starting-templates.ts`) + per-letter hooks (`letter-hooks.ts`) + live stats (`lib/n-letter-template.ts`). Data = ENABLE + frequency common tier (`data/word-bank/{4,6,7}.json`, built by `build-word-bank.mjs 4 6 7`). Run `node scripts/check-duplicate-content.mjs` after build to verify template pages stay differentiated |
 | Connections | `/connections-hint-today`, `/connections-answers`, `/connections-answers/[date]` (per-date page, see below), `/connections-stats` (live archive statistics from `lib/connections-stats.ts` + word lookup loading `public/data/connections-words.json`, built by `scripts/generate-connections-word-index.mjs`, gitignored), `/connections-unlimited` (playable game, 120-puzzle build-time pool from the archive, newest 14 days excluded) |
 | Strands | `/strands-hint-today`, `/strands-answers`, `/strands-answers/[date]` (per-date page, see below), `/strands-unlimited` (playable trace board; word paths derived at build by `lib/strands-solver.ts`, newest 14 days excluded) |
-| Spelling Bee | `/spelling-bee-answers` (today's words/pangram/Genius score, spoiler curtains), `/spelling-bee-answers/[date]` (archive, SSG from all past puzzles, `dynamicParams = false`), `/spelling-bee-hints-today` (progressive hints: grid → two-letter list → staged pangram → per-word clues from `lib/spelling-bee-hints.ts` + `data/spelling-bee-definitions.json`), `/spelling-bee-unlimited` (playable hive game, 120-puzzle anonymised archive pool, newest 14 days excluded; pure scoring in `lib/spelling-bee-scoring.ts` so the client bundle skips the data JSON) |
+| Spelling Bee | `/spelling-bee-answers` (today's words/pangram/Genius score, spoiler curtains), `/spelling-bee-answers/[date]` (archive, SSG from all past puzzles, `dynamicParams = false`), `/spelling-bee-hints-today` (progressive hints: grid → two-letter list → staged pangram → per-word clues from `lib/spelling-bee-hints.ts` + `data/spelling-bee-definitions.json`), `/spelling-bee-solver`, `/spelling-bee-word-history` (loads static `app/puzzle-data/spelling-bee-history.json/route.ts`), `/spelling-bee-unlimited` (playable hive game, 120-puzzle anonymised archive pool, newest 14 days excluded; pure scoring in `lib/spelling-bee-scoring.ts` so the client bundle skips the data JSON) |
 | Pips | `/pips-hint-today` (Easy/Medium/Hard tabs, 4-step hint ladder from `lib/pips-hints.ts`), `/pips-answers` (hub + month-by-month archive explorer loading `public/data/pips/<YYYY-MM>.json`, built by `scripts/generate-pips-archive.mjs`, gitignored), `/pips-answers/[date]` (per-date page from `data/date-pages.json` `pips`), `/how-to-play-pips` (guide: rules, `PipsRuleExamples` diagrams, worked example on Pips #1 Easy, strategies whose numbers all come from `lib/pips-stats.ts`) |
 | Content | `/how-to-play-wordle`, `/wordle-hint-faq`, `/guides`, `/guides/[slug]`, `/blog`, `/blog/[slug]` |
 | Legal / misc | `/about`, `/contact`, `/privacy-policy`, `/terms-of-service`, `/share` |
@@ -62,9 +64,9 @@ Redirects (legacy short URLs, old Strands paths, dropped `/es` locale) live in `
 
 ---
 
-## Daily data pipelines (Wordle / Connections / Strands / Spelling Bee)
+## Daily data pipelines (Wordle / Connections / Strands / Spelling Bee / Pips)
 
-This is the core of the site — understand it before touching anything date-related. All four games share the same shape: **NYT JSON endpoint → idempotent updater script → `data/*-daily.json` → cached read layer**. All date logic uses **America/New_York** to match NYT's rollover (`getTodayDateString()` in `lib/wordle-daily.ts` is the shared source of truth — Connections/Strands import it). **Spelling Bee rolls over at 3 AM ET**, not midnight: its pages use `getSpellingBeeTodayDateString()` from `lib/spelling-bee-daily.ts`.
+This is the core of the site — understand it before touching anything date-related. All five games share the same shape: **NYT JSON endpoint → idempotent updater script → `data/*-daily.json` → cached read layer**. All date logic uses **America/New_York** to match NYT's rollover (`getTodayDateString()` in `lib/wordle-daily.ts` is the shared source of truth — Connections/Strands/Pips import it). **Spelling Bee rolls over at 3 AM ET**, not midnight: its pages use `getSpellingBeeTodayDateString()` from `lib/spelling-bee-daily.ts` (shared clock in `lib/spelling-bee-clock.mjs`).
 
 **The data runs one day ahead.** Updaters prefetch tomorrow's puzzle (`scripts/lib/daily-updater.mjs`) so the rebuild right after the rollover already has it. Each read layer therefore filters everything through a private `released()` (`date <= today`) — every public accessor must read through it, never `loadData()` directly, or tomorrow's answer leaks. `scripts/check-future-leak.mjs` runs after every CI build and blocks the deploy if any rendered page / client chunk mentions an unreleased date. The repo is public, so tomorrow's puzzle is visible in `data/` on GitHub; updater logs never print answers.
 
@@ -77,7 +79,7 @@ This is the core of the site — understand it before touching anything date-rel
 | Spelling Bee | `data/spelling-bee-daily.json` — puzzles with `centerLetter`, `outerLetters`, `pangrams`, `answers` (pangrams merged in — the v1 endpoint's `answers` excludes them) | `…/svc/spelling-bee/v1` (no v2) | `scripts/update-spelling-bee.mjs` (+ `seed-spelling-bee.mjs` backfill) | `lib/spelling-bee-daily.ts` — also computes scoring (`getSpellingBeeScoring()`: word points, total, Genius = 70% of max, rank ladder, bingo) |
 
 - **Read APIs:** Wordle — `getTodayPuzzle()`, `getYesterdayPuzzle()`, `getRecentPuzzles(n)`, `getPuzzleByDate()`, `getPuzzlesByMonth()`, `getAvailableMonths()`, `getPuzzleCount()`. Connections/Strands mirror this — `getToday*()`, `getRecent*(n)`, `get*ByDate()`, `getArchive*()` (today excluded for spoilers), `get*Stats()`, plus hint helpers (`firstLetterHint`, `spangramClue`, `themeWordClue`).
-- **Automation:** `.github/workflows/deploy-cloudflare.yml` runs on every push, on `workflow_dispatch`, and on a fallback `schedule` (`30 8 * * *` UTC). The **on-time daily deploys** are dispatched by `workers/deploy-trigger/` — a separate Cloudflare Cron Trigger worker (deployed by `deploy-trigger-worker.yml`, needs the `DEPLOY_TRIGGER_TOKEN` repo secret) that fires at 00:05 ET (Wordle/Connections/Strands) and 03:05 ET (Spelling Bee), DST-aware. GitHub's `schedule` alone was hours late. The workflow runs `update:wordle`, then `update:connections`, `update:strands`, and `update:spelling-bee` (all `continue-on-error: true`, so a non-Wordle fetch failure won't block deploy — Wordle is the hard dependency), then the definition scripts. On `schedule` / `workflow_dispatch` runs of `main` it commits the updated JSON back to `main`, then builds → runs the leak check → deploys. See `docs/daily-freshness-plan.md`.
+- **Automation:** `.github/workflows/deploy-cloudflare.yml` runs on every push, on `workflow_dispatch`, and on a fallback `schedule` (`30 8 * * *` UTC). The **on-time daily deploys** are dispatched by `workers/deploy-trigger/` — a separate Cloudflare Cron Trigger worker (deployed by `deploy-trigger-worker.yml`, needs the `DEPLOY_TRIGGER_TOKEN` repo secret) that fires at 00:05 ET (Wordle/Connections/Strands/Pips) and 03:05 ET (Spelling Bee), DST-aware. GitHub's `schedule` alone was hours late. The workflow runs `update:wordle`, then `update:connections`, `update:strands`, `update:spelling-bee`, and `update:pips` (all `continue-on-error: true`, so a non-Wordle fetch failure won't block deploy — Wordle is the hard dependency), then the definition scripts. On `schedule` / `workflow_dispatch` runs of `main` it commits the updated JSON back to `main`, then builds → runs the leak check → deploys. See `docs/daily-freshness-plan.md`.
 - **Per-date pages (Connections/Strands):** only dates from `data/date-pages.json` onward get a page — history before that stays on the archive hubs; never backfill old dates in bulk (owner's "no mass homogeneous pages" rule). Content is deterministic: Connections word history counts only *earlier* puzzles, so a published page never changes. Pages open answers-first (`StagedHints initialStage={3}`) with a hint-mode switch. See `docs/daily-date-pages-plan.md`.
 - **Wordle hint generation:** `lib/wordle-hints.ts` → `generateHints(puzzle)` returns 5 progressive `HintLevel`s (composition → vowels → first letter → last letter → pattern). **Note:** hardcoded for 5-letter words (uses `word[4]`), since the NYT daily is always 5 letters.
 
@@ -129,6 +131,9 @@ A static SEO cluster of five-letter word lists — separate from the daily pipel
 | Game type defs | `types/wordle-daily.ts`, `types/connections.ts`, `types/strands.ts` |
 | Guides data (~5 entries) | `data/guides.ts` |
 | Blog posts (MDX) | `blogs/en/*.mdx` |
+| Puzzle tools UI (`wordle-analyzer`, `trap-trainer`, `make-your-own-wordle`, `spelling-bee-solver`, `bee-word-history`, `without-vowels`) | `components/puzzle-tools/` (`ToolLanding`, `WordleAnalyzer`, `TrapTrainer`, `ChallengeMaker`, `ChallengeGame`, `BeeSolver`, `BeeHistoryLookup`, `VowelFinder`) + `content/<tool>/en.mdx` |
+| Puzzle tools logic & static data endpoint | `lib/wordle-feedback.ts`, `lib/wordle-analyzer.ts`, `lib/wordle-traps.ts`, `lib/custom-wordle.ts`, `lib/spelling-bee-solver.ts`, `lib/bee-word-history.ts`, `lib/bee-word-history-index.ts`, `app/puzzle-data/spelling-bee-history.json/route.ts` |
+| Unit tests | `scripts/tests/*.test.mjs` + `scripts/tests/ts-loader.mjs` (`pnpm test`) |
 | Legal / about content (MDX) | `content/{about,privacy-policy,terms-of-service}/en.mdx` |
 | SEO metadata helpers | `lib/metadata.ts` |
 | Schema.org JSON-LD | `lib/jsonld.tsx` |
@@ -154,4 +159,4 @@ A static SEO cluster of five-letter word lists — separate from the daily pipel
 - **Domain:** wordlehint.info
 - **Tone:** helpful, game-focused, casual-expert
 - **Colors:** Wordle palette — green (correct) / yellow (present) / gray (absent); see `tailwind.config.ts`
-- **Brand stays Wordle-first:** WordleHint is the brand and Wordle is the hero. Connections and Strands are complementary daily-puzzle hint pages, not co-equal brands — keep them as supporting content, not a rename of the site.
+- **Brand stays Wordle-first:** WordleHint is the brand and Wordle is the hero. Connections, Strands, Spelling Bee, and Pips are complementary daily-puzzle hint pages, not co-equal brands — keep them as supporting content, not a rename of the site.
