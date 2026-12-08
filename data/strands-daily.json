@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T05:06:04.865Z",
+  "lastUpdated": "2026-12-08T05:06:04.644Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25311,6 +25311,30 @@
         "STBILS",
         "ENLEUI",
         "BDYFLD"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": 1011,
+      "editor": "Tracy Bennett",
+      "clue": "If you play your cards right ...",
+      "spangram": "LOSTINTHESHUFFLE",
+      "themeWords": [
+        "CRIBBAGE",
+        "EUCHRE",
+        "RUMMY",
+        "SOLITAIRE",
+        "SPIT"
+      ],
+      "board": [
+        "LOSMUR",
+        "ERTMPS",
+        "HCIYIT",
+        "UENSER",
+        "IRTOII",
+        "BCHLTA",
+        "BAEHFL",
+        "GESUFE"
       ]
     }
   ]

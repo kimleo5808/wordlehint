@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T05:06:04.357Z",
+  "lastUpdated": "2026-12-08T05:06:04.073Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -59969,6 +59969,53 @@
             "FORKLIFT",
             "PLATEAU",
             "SPOONERISM"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "id": 1277,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "GLIMPSE",
+          "words": [
+            "GANDER",
+            "GLANCE",
+            "LOOK",
+            "PEEP"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "SCUBA GEAR",
+          "words": [
+            "FINS",
+            "MASK",
+            "REGULATOR",
+            "TANK"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "ZODIAC SYMBOLS",
+          "words": [
+            "BULL",
+            "LION",
+            "RAM",
+            "SCALES"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "SILLY ___",
+          "words": [
+            "BILLY",
+            "GOOSE",
+            "PUTTY",
+            "STRING"
           ]
         }
       ]

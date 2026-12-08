@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T05:06:05.864Z",
+  "lastUpdated": "2026-12-08T05:06:05.408Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68690,6 +68690,65 @@
         "mobilize",
         "oboe",
         "zombie"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-09",
+      "id": 27664,
+      "centerLetter": "l",
+      "outerLetters": [
+        "n",
+        "o",
+        "u",
+        "c",
+        "e",
+        "h"
+      ],
+      "pangrams": [
+        "luncheon"
+      ],
+      "answers": [
+        "cell",
+        "cello",
+        "cellule",
+        "clench",
+        "cloche",
+        "clone",
+        "clue",
+        "colleen",
+        "colon",
+        "colonel",
+        "cool",
+        "coulee",
+        "cull",
+        "echelon",
+        "heel",
+        "hell",
+        "hellhole",
+        "hello",
+        "hole",
+        "hull",
+        "lech",
+        "leech",
+        "loch",
+        "loco",
+        "loll",
+        "lone",
+        "loon",
+        "louche",
+        "lull",
+        "lulu",
+        "lunch",
+        "luncheon",
+        "lune",
+        "noel",
+        "nucleon",
+        "null",
+        "oleo",
+        "uncle",
+        "unclench",
+        "uncool"
       ],
       "editor": "Sam Ezersky"
     }
