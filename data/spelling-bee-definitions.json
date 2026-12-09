@@ -4956,6 +4956,7 @@
     "definition": "The lowest limit.",
     "partOfSpeech": "noun"
   },
+  "minivan": null,
   "mink": null,
   "minor": null,
   "mint": {
@@ -5723,6 +5724,7 @@
   "pate": null,
   "path": null,
   "patina": null,
+  "paving": null,
   "pawl": null,
   "pawpaw": null,
   "payee": null,
@@ -7204,6 +7206,8 @@
   },
   "validly": null,
   "valor": null,
+  "vamp": null,
+  "vamping": null,
   "vanilla": {
     "definition": "Any tropical, climbing orchid of the genus Vanilla (especially Vanilla planifolia), bearing podlike fruit yielding an extract used in flavoring food or in perfumes.",
     "partOfSpeech": "noun"
@@ -7216,6 +7220,7 @@
     "definition": "That which is vain, futile, or worthless; that which is of no value, use or profit.",
     "partOfSpeech": "noun"
   },
+  "vaping": null,
   "vaxed": null,
   "vaxxed": null,
   "veep": {

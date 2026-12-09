@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T05:06:04.644Z",
+  "lastUpdated": "2026-12-09T05:06:03.529Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25335,6 +25335,30 @@
         "BCHLTA",
         "BAEHFL",
         "GESUFE"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id": 1012,
+      "editor": "Tracy Bennett",
+      "clue": "But I digress ...",
+      "spangram": "MARGINALIA",
+      "themeWords": [
+        "ANNOTATION",
+        "ASIDE",
+        "ASTERISK",
+        "COMMENT",
+        "FOOTNOTE"
+      ],
+      "board": [
+        "OTATIO",
+        "NMOCDN",
+        "NMTIEA",
+        "AENSES",
+        "FOAIRT",
+        "MOETSA",
+        "ATNOKI",
+        "RGINAL"
       ]
     }
   ]
