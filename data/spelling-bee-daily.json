@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:06:04.066Z",
+  "lastUpdated": "2026-12-10T05:06:06.777Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68826,6 +68826,43 @@
         "vamp",
         "vamping",
         "vaping"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-11",
+      "id": 23311,
+      "centerLetter": "u",
+      "outerLetters": [
+        "e",
+        "i",
+        "k",
+        "l",
+        "p",
+        "y"
+      ],
+      "pangrams": [
+        "puppylike"
+      ],
+      "answers": [
+        "lieu",
+        "lull",
+        "lulu",
+        "pileup",
+        "puke",
+        "pule",
+        "puli",
+        "pull",
+        "pulley",
+        "pulp",
+        "pulpy",
+        "pupil",
+        "puppy",
+        "puppylike",
+        "ukulele",
+        "upkeep",
+        "yule",
+        "yuppie"
       ],
       "editor": "Sam Ezersky"
     }

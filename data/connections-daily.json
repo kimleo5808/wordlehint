@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:06:03.036Z",
+  "lastUpdated": "2026-12-10T05:06:05.603Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60063,6 +60063,53 @@
             "MINIFIG",
             "PEPLUM",
             "SUBLIME"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "id": 1279,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "NOBLE TITLES",
+          "words": [
+            "COUNT",
+            "DUKE",
+            "EARL",
+            "LORD"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+          "words": [
+            "DOTTED",
+            "EIGHTH",
+            "HALF",
+            "WHOLE"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "CONSPICUOUS",
+          "words": [
+            "GROSS",
+            "MARKED",
+            "OBVIOUS",
+            "PATENT"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+          "words": [
+            "CAUTIOUS",
+            "DELICATE",
+            "GENT",
+            "GINGER"
           ]
         }
       ]
