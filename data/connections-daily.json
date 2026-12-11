@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:06:05.603Z",
+  "lastUpdated": "2026-12-11T05:06:05.188Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60110,6 +60110,53 @@
             "DELICATE",
             "GENT",
             "GINGER"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": 1280,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "PERSONAL WELL-BEING",
+          "words": [
+            "BENEFIT",
+            "GOOD",
+            "INTEREST",
+            "SAKE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+          "words": [
+            "GORILLA",
+            "HEDGEHOG",
+            "PLUMBER",
+            "TOMB RAIDER"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "LEFT, IN DIFFERENT CONTEXTS",
+          "words": [
+            "LEFT",
+            "PORT",
+            "SINISTER",
+            "WEST"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ENDING IN PARTS OF THE FACE",
+          "words": [
+            "DIAGNOSE",
+            "HIGHBROW",
+            "URCHIN",
+            "VERMOUTH"
           ]
         }
       ]

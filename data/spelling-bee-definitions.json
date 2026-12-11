@@ -52,11 +52,16 @@
   },
   "accede": null,
   "acceded": null,
+  "accent": null,
+  "accentuate": null,
+  "accept": null,
+  "acceptance": null,
   "accord": {
     "definition": "Agreement or concurrence of opinion, will, or action.",
     "partOfSpeech": "noun"
   },
   "aced": null,
+  "acetate": null,
   "acetic": null,
   "ache": {
     "definition": "Continued dull pain, as distinguished from sudden twinges, or spasmodic pain.",
@@ -89,7 +94,9 @@
   "actual": null,
   "actuality": null,
   "actually": null,
+  "actuate": null,
   "acuity": null,
+  "acute": null,
   "acyclic": null,
   "adage": null,
   "adamant": {
@@ -535,6 +542,7 @@
     "definition": "The action of trying at something.",
     "partOfSpeech": "noun"
   },
+  "attenuate": null,
   "attic": {
     "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other building, generally used for storage or habitation.",
     "partOfSpeech": "noun"
@@ -544,6 +552,7 @@
     "partOfSpeech": "verb"
   },
   "attractor": null,
+  "attune": null,
   "attuning": null,
   "aught": null,
   "augur": {
@@ -1243,6 +1252,7 @@
   "canopy": null,
   "cant": null,
   "cantata": null,
+  "canteen": null,
   "cantina": {
     "definition": "A drinking establishment, often specifically of the type found in Latin America.",
     "partOfSpeech": "noun"
@@ -1310,6 +1320,7 @@
     "definition": "Of the Western Christian church, as differentiated from e.g. the Orthodox church.",
     "partOfSpeech": "adjective"
   },
+  "catnap": null,
   "cattail": null,
   "cattily": null,
   "catty": null,
@@ -1346,6 +1357,7 @@
   },
   "cellule": null,
   "cent": null,
+  "cetacean": null,
   "chador": {
     "definition": "A loose robe, made from a single cloth, worn as a combination head covering, veil and shawl by Muslim women, especially in Iran.",
     "partOfSpeech": "noun"
@@ -1909,6 +1921,7 @@
   },
   "cute": null,
   "cutout": null,
+  "cutup": null,
   "cyan": null,
   "cyclical": null,
   "cyclically": null,
@@ -2646,6 +2659,7 @@
   "empathy": null,
   "empty": null,
   "enable": null,
+  "enact": null,
   "enamel": {
     "definition": "An opaque, glassy coating baked onto metal or ceramic objects.",
     "partOfSpeech": "noun"
@@ -5692,6 +5706,7 @@
   "panama": null,
   "pancake": null,
   "pancaked": null,
+  "pancetta": null,
   "panda": null,
   "pandan": null,
   "pane": null,
@@ -5723,6 +5738,8 @@
   "partial": null,
   "partita": null,
   "pate": null,
+  "patent": null,
+  "patentee": null,
   "path": null,
   "patina": null,
   "paving": null,
@@ -5735,6 +5752,7 @@
   "peak": null,
   "peaked": null,
   "peal": null,
+  "peanut": null,
   "peat": null,
   "peaty": null,
   "pebble": null,
@@ -5780,11 +5798,13 @@
     "definition": "A scribe, or person who copies texts",
     "partOfSpeech": "noun"
   },
+  "pennant": null,
   "penne": null,
   "penned": null,
   "penning": null,
   "penny": null,
   "pent": null,
+  "pentane": null,
   "peon": null,
   "peony": null,
   "people": {
@@ -6091,7 +6111,9 @@
   "puma": null,
   "pump": null,
   "pumpkin": null,
+  "punctuate": null,
   "punning": null,
+  "punt": null,
   "pupa": null,
   "pupae": null,
   "pupal": null,
@@ -6378,6 +6400,7 @@
     "definition": "A small drum.",
     "partOfSpeech": "noun"
   },
+  "tacet": null,
   "tach": {
     "definition": "Tachometer",
     "partOfSpeech": "noun"
@@ -6526,6 +6549,7 @@
   "taunting": null,
   "taupe": null,
   "taut": null,
+  "tauten": null,
   "tautly": null,
   "taxation": null,
   "taxed": null,
@@ -6536,6 +6560,7 @@
     "partOfSpeech": "verb"
   },
   "teachable": null,
+  "teacup": null,
   "team": {
     "definition": "A set of draught animals, such as two horses in front of a carriage.",
     "partOfSpeech": "noun"
@@ -7008,6 +7033,8 @@
     "partOfSpeech": "noun"
   },
   "tuna": null,
+  "tune": null,
+  "tuneup": null,
   "tunic": {
     "definition": "A garment worn over the torso, with or without sleeves, and of various lengths reaching from the hips to the ankles.",
     "partOfSpeech": "noun"
@@ -7060,6 +7087,8 @@
   "ulnae": null,
   "ululate": null,
   "umlaut": null,
+  "unacceptance": null,
+  "unapt": null,
   "unban": null,
   "unbolt": null,
   "unbutton": {
@@ -7092,6 +7121,7 @@
   },
   "undoing": null,
   "undue": null,
+  "uneaten": null,
   "unfed": {
     "definition": "A mosquito that has not had a blood meal.",
     "partOfSpeech": "noun"
@@ -7171,6 +7201,7 @@
   },
   "until": null,
   "unto": null,
+  "untune": null,
   "untuning": null,
   "upbringing": null,
   "updo": null,

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:06:06.141Z",
+  "lastUpdated": "2026-12-11T05:06:05.769Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25384,6 +25384,31 @@
         "SITOFS",
         "OMESSE",
         "OTHLDE"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "id": 1014,
+      "editor": "Tracy Bennett",
+      "clue": "Why not both?",
+      "spangram": "HIGHANDDRY",
+      "themeWords": [
+        "ARID",
+        "DEHYDRATED",
+        "ELEVATED",
+        "LOFTY",
+        "PARCHED",
+        "TALL"
+      ],
+      "board": [
+        "YTHARD",
+        "OFIDHI",
+        "LDGEYA",
+        "TEHDRT",
+        "AELADE",
+        "VENPAC",
+        "LTYDRH",
+        "LARDDE"
       ]
     }
   ]
