@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With I — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With I — Wordle List",
     description: `All ${total} five-letter words starting with I, organized for Wordle. See the best I opening words like IRATE and IDEAL, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with i",

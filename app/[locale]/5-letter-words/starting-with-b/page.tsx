@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With B — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With B — Wordle List",
     description: `All ${total} five-letter words starting with B, organized for Wordle. See the best B opening words like BEARD and BRACE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with b",

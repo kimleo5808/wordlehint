@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With F — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With F — Wordle List",
     description: `All ${total} five-letter words starting with F, organized for Wordle. See the best F opening words like FLAME and FRAME, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with f",

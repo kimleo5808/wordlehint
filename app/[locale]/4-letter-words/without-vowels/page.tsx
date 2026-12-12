@@ -47,7 +47,7 @@ export async function generateMetadata({
   const words = withoutVowels(4);
   return constructMetadata({
     page: "FourLetterWordsWithoutVowels",
-    title: `4 Letter Words Without Vowels — All ${words.length} of Them`,
+    title: `4 Letter Words Without Vowels (${words.length} Words)`,
     description: `Every 4 letter word with no A, E, I, O or U: LYNX, MYTH, SYNC and ${words.length - 3} more, with Scrabble values. The rack-saving list for vowel-starved turns.`,
     keywords: [
       "4 letter words without vowels",

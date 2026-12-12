@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With V — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With V — Wordle List",
     description: `All ${total} five-letter words starting with V, organized for Wordle. See the best V opening words like VOICE and VALUE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with v",

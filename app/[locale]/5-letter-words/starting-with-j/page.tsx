@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With J — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With J — Wordle List",
     description: `All ${total} five-letter words starting with J, organized for Wordle. See the best J opening words like JOINT and JOIST, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with j",

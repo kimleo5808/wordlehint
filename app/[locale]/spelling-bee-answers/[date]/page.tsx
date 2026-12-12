@@ -2,6 +2,7 @@ import { BASE_URL } from "@/config/site";
 import { Locale, LOCALES } from "@/i18n/routing";
 import { articleSchema, breadcrumbSchema, JsonLd } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { formatShortDate, isDatePageExpired } from "@/lib/date-pages";
 import {
   getArchiveSpellingBee,
   getSpellingBeeByDate,
@@ -45,9 +46,11 @@ export async function generateMetadata({
   const puzzle = getSpellingBeeByDate(date);
   if (!puzzle) return {};
   const formatted = formatLong(date);
+  const shortDate = formatShortDate(date);
+  const expired = isDatePageExpired(date, getSpellingBeeTodayDateString());
   return constructMetadata({
     page: "SpellingBeeAnswersArchive",
-    title: `NYT Spelling Bee Answers for ${formatted} - All Words & Pangram`,
+    title: `Spelling Bee Answers — ${shortDate}`,
     description: `The complete NYT Spelling Bee answers for ${formatted}: full word list, pangram, total points, and the Genius score for that day's puzzle.`,
     keywords: [
       `spelling bee answers ${date}`,
@@ -55,6 +58,8 @@ export async function generateMetadata({
       "spelling bee answers",
       "spelling bee pangram",
     ],
+    noIndex: expired,
+    follow: true,
     locale: locale as Locale,
     path: `/spelling-bee-answers/${date}`,
     canonicalUrl: `/spelling-bee-answers/${date}`,

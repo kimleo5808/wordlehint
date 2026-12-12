@@ -129,3 +129,9 @@ jobs:
             [ "$attempt" -lt 3 ] && sleep 30
           done
           exit 1
+
+      # Notify Bing / DuckDuckGo / Yahoo / Copilot immediately after live deploy
+      - name: Notify IndexNow
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: pnpm run ping:indexnow

@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With Z — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With Z — Wordle List",
     description: `All ${total} five-letter words starting with Z, organized for Wordle. See the best Z opening words like ZEBRA and ZESTY, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with z",

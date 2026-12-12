@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With R — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With R — Wordle List",
     description: `All ${total} five-letter words starting with R, organized for Wordle. See the best R opening words like RAISE and ROAST, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with r",

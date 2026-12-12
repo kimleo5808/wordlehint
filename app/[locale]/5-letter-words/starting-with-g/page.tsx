@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With G — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With G — Wordle List",
     description: `All ${total} five-letter words starting with G, organized for Wordle. See the best G opening words like GRACE and GRADE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with g",

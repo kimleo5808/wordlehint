@@ -22,7 +22,7 @@ export async function generateMetadata({
     page: "SpellingBeeSolver",
     path: href,
     canonicalUrl: href,
-    title: "Spelling Bee Solver | Seven-Letter Hive and Pangram Hints",
+    title: "Spelling Bee Solver — Hive & Pangram Finder",
     description:
       "Enter your seven hive letters to see word counts, points and pangrams. Choose a length for two-letter hints or reveal answers from a matching archived puzzle.",
     keywords: [

@@ -25,7 +25,9 @@ import {
   getAlsoOnDate,
   getConnectionsDatePages,
   getConnectionsNeighbors,
+  isDatePageExpired,
 } from "@/lib/date-pages";
+import { getTodayDateString } from "@/lib/wordle-daily";
 import {
   articleSchema,
   breadcrumbSchema,
@@ -72,6 +74,7 @@ export async function generateMetadata({
   const puzzle = getPage(date);
   if (!puzzle) return {};
   const short = formatShortDate(date);
+  const expired = isDatePageExpired(date, getTodayDateString());
   return constructMetadata({
     page: "ConnectionsDate",
     title: `Connections #${puzzle.id} Hints & Answers — ${short}`,
@@ -82,6 +85,8 @@ export async function generateMetadata({
       `connections hints ${date}`,
       "nyt connections answers",
     ],
+    noIndex: expired,
+    follow: true,
     locale: locale as Locale,
     path: `/connections-answers/${date}`,
     canonicalUrl: `/connections-answers/${date}`,

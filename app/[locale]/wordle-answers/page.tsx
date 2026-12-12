@@ -47,10 +47,15 @@ export async function generateMetadata({
   params: Params;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const monthYear = new Date(`${getTodayDateString()}T12:00:00Z`).toLocaleDateString(
+    "en-US",
+    { month: "short", year: "numeric", timeZone: "UTC" }
+  );
   return constructMetadata({
     page: "WordleAnswers",
-    title: PAGE_META.title,
-    description: PAGE_META.description,
+    title: `Past Wordle Answers List (${monthYear}) — No Spoilers`,
+    description:
+      "Search all past Wordle answers with definitions, dates, and puzzle numbers. Updated daily with today's answer hidden behind a spoiler shield.",
     keywords: PAGE_META.keywords,
     locale: locale as Locale,
     path: "/wordle-answers",

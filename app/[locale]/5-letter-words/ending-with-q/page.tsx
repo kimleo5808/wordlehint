@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = endingLetterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Ending in Q — The Complete (Tiny) Wordle List",
+    title: "5 Letter Words Ending in Q — Complete Wordle List",
     description: `All ${total} five-letter words ending in Q. Q rarely ends a word, none are in the answer pool, so a Q ending can't be the daily Wordle — here's the full list with honest advice.`,
     keywords: [
       "5 letter words ending in q",

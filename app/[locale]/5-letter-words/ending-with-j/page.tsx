@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = endingLetterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Ending in J — The Complete (Tiny) Wordle List",
+    title: "5 Letter Words Ending in J — Complete Wordle List",
     description: `All ${total} five-letter words ending in J, the rarest Wordle ending. None are in the answer pool, so a J ending can't be the daily answer — here's the full list with honest advice.`,
     keywords: [
       "5 letter words ending in j",

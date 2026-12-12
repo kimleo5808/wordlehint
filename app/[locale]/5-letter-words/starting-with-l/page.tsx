@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With L — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With L — Wordle List",
     description: `All ${total} five-letter words starting with L, organized for Wordle. See the best L opening words like LEARN and LANCE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with l",

@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With Y — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With Y — Wordle List",
     description: `All ${total} five-letter words starting with Y, organized for Wordle. See the best Y opening words like YEARN and YEAST, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with y",

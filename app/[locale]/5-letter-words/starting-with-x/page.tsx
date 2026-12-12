@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With X — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With X — Wordle List",
     description: `All ${total} five-letter words starting with X. A short reference list, with Wordle notes on why the daily answer never starts with X.`,
     keywords: [
       "5 letter words starting with x",

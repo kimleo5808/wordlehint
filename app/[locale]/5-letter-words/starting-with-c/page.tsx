@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With C — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With C — Wordle List",
     description: `All ${total} five-letter words starting with C, organized for Wordle. See the best C opening words like CRANE and CRATE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with c",

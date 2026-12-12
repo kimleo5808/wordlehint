@@ -20,7 +20,7 @@ export async function generateMetadata({
     page: "CustomWordleMaker",
     path: makerPath,
     canonicalUrl: makerPath,
-    title: "Make Your Own Wordle | Create a Challenge for a Friend",
+    title: "Make Your Own Wordle — Custom Puzzle Maker",
     description:
       "Pick a five-letter secret, add an optional clue and test the board. Create a link a friend can open to play your custom Wordle in six guesses.",
     keywords: ["make your own wordle", "custom Wordle maker", "create a Wordle for a friend"],

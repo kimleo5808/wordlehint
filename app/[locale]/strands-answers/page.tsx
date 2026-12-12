@@ -64,12 +64,17 @@ export async function generateMetadata({
   params: Params;
 }): Promise<Metadata> {
   const { locale } = await params;
+  const monthYear = new Date(`${getTodayDateString()}T12:00:00Z`).toLocaleDateString(
+    "en-US",
+    { month: "short", year: "numeric", timeZone: "UTC" }
+  );
   return constructMetadata({
     page: "StrandsArchive",
-    title: "NYT Strands Archive — Past Answers & Spangrams",
+    title: `NYT Strands Answers & Spangrams (${monthYear})`,
     description:
-      "Browse past NYT Strands puzzles with every spangram and theme word. Search any answer, spangram, clue, or puzzle number. Updated daily, spoiler-free.",
+      "Search every NYT Strands answer, theme clue, and spangram — updated daily with direct links to today's spoiler-free Strands hints and full board paths.",
     keywords: [
+      "strands answers",
       "strands archive",
       "past strands answers",
       "strands answers list",

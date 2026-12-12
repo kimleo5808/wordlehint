@@ -14,7 +14,9 @@ import {
   getAlsoOnDate,
   getPipsDatePages,
   getPipsNeighbors,
+  isDatePageExpired,
 } from "@/lib/date-pages";
+import { getTodayDateString } from "@/lib/wordle-daily";
 import {
   articleSchema,
   breadcrumbSchema,
@@ -63,6 +65,7 @@ export async function generateMetadata({
   const puzzle = getPage(date);
   if (!puzzle) return {};
   const short = formatShortDate(date);
+  const expired = isDatePageExpired(date, getTodayDateString());
   return constructMetadata({
     page: "PipsDate",
     title: `NYT Pips #${puzzle.id} Answers & Hints — ${short}`,
@@ -73,6 +76,8 @@ export async function generateMetadata({
       `nyt pips ${date}`,
       "pips answers",
     ],
+    noIndex: expired,
+    follow: true,
     locale: locale as Locale,
     path: `/pips-answers/${date}`,
     canonicalUrl: `/pips-answers/${date}`,

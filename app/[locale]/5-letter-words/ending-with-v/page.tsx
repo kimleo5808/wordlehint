@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = endingLetterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Ending in V — The Complete (Tiny) Wordle List",
+    title: "5 Letter Words Ending in V — Complete Wordle List",
     description: `All ${total} five-letter words ending in V. English adds a silent E after V, so none are in the answer pool and a V ending can't be the daily Wordle — full list with honest advice.`,
     keywords: [
       "5 letter words ending in v",

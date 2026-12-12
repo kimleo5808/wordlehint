@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With S — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With S — Wordle List",
     description: `All ${total} five-letter words starting with S, organized for Wordle. See the best S opening words, which S words were past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with s",

@@ -26,7 +26,8 @@
     "seed:spelling-bee": "node scripts/seed-spelling-bee.mjs",
     "update:spelling-bee": "node scripts/update-spelling-bee.mjs",
     "update:pips": "node scripts/update-pips.mjs",
-    "og:images": "node scripts/generate-og-images.mjs"
+    "og:images": "node scripts/generate-og-images.mjs",
+    "ping:indexnow": "node scripts/ping-indexnow.mjs"
   },
   "dependencies": {
     "@next/bundle-analyzer": "^16.1.5",

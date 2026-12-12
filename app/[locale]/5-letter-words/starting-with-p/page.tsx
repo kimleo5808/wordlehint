@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With P — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With P — Wordle List",
     description: `All ${total} five-letter words starting with P, organized for Wordle. See the best P opening words like PLATE and POINT, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with p",

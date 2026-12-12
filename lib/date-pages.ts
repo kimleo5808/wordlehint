@@ -24,6 +24,11 @@ export const CONNECTIONS_DATE_PAGES_START: string = dateConfig.connections;
 export const STRANDS_DATE_PAGES_START: string = dateConfig.strands;
 export const PIPS_DATE_PAGES_START: string = dateConfig.pips;
 
+export {
+  DATE_PAGE_INDEX_WINDOW_DAYS,
+  isDatePageExpired,
+} from "@/lib/date-page-window";
+
 /** Pips puzzles that have a date page, oldest first. */
 export const getPipsDatePages = cache((): PipsPuzzle[] =>
   getAllPips().filter((p) => p.date >= PIPS_DATE_PAGES_START)

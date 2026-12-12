@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With O — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With O — Wordle List",
     description: `All ${total} five-letter words starting with O, organized for Wordle. See the best O opening words like OCEAN and ORATE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with o",

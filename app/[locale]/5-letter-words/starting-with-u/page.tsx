@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With U — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With U — Wordle List",
     description: `All ${total} five-letter words starting with U, organized for Wordle. See the best U opening words like UNTIE and UNDER, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with u",

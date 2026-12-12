@@ -13,7 +13,9 @@ import {
   getAlsoOnDate,
   getStrandsDatePages,
   getStrandsNeighbors,
+  isDatePageExpired,
 } from "@/lib/date-pages";
+import { getTodayDateString } from "@/lib/wordle-daily";
 import {
   articleSchema,
   breadcrumbSchema,
@@ -58,6 +60,7 @@ export async function generateMetadata({
   const puzzle = getPage(date);
   if (!puzzle) return {};
   const short = formatShortDate(date);
+  const expired = isDatePageExpired(date, getTodayDateString());
   return constructMetadata({
     page: "StrandsDate",
     title: `Strands #${puzzle.id} Answers & Spangram — ${short}`,
@@ -68,6 +71,8 @@ export async function generateMetadata({
       `strands spangram ${date}`,
       "nyt strands answers",
     ],
+    noIndex: expired,
+    follow: true,
     locale: locale as Locale,
     path: `/strands-answers/${date}`,
     canonicalUrl: `/strands-answers/${date}`,

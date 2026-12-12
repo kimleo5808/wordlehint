@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With D — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With D — Wordle List",
     description: `All ${total} five-letter words starting with D, organized for Wordle. See the best D opening words like DEALT and DRAIN, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with d",

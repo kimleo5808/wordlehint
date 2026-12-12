@@ -14,6 +14,7 @@ import {
   JsonLd,
 } from "@/lib/jsonld";
 import { constructMetadata } from "@/lib/metadata";
+import { formatShortDate, isDatePageExpired } from "@/lib/date-pages";
 import {
   getAllPuzzles,
   getPuzzleByDate,
@@ -53,10 +54,12 @@ export async function generateMetadata({
     "en-US",
     { month: "long", day: "numeric", year: "numeric" }
   );
+  const shortDate = formatShortDate(date);
+  const expired = isDatePageExpired(date, getTodayDateString());
 
   return constructMetadata({
     page: "WordleHintDate",
-    title: `Wordle Hint for ${formattedDate} — Puzzle #${puzzle.id}`,
+    title: `Wordle Hint — ${shortDate} (#${puzzle.id})`,
     description: `Wordle hints and answer for ${formattedDate} (Puzzle #${puzzle.id}). 5 progressive clues, word definition, difficulty rating, and strategy tips.`,
     keywords: [
       `wordle hint ${date}`,
@@ -66,6 +69,8 @@ export async function generateMetadata({
       "wordle answer",
       "wordle clue",
     ],
+    noIndex: expired,
+    follow: true,
     locale: locale as Locale,
     path: `/wordle-hint/${date}`,
     canonicalUrl: `/wordle-hint/${date}`,

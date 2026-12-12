@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With H — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With H — Wordle List",
     description: `All ${total} five-letter words starting with H, organized for Wordle. See the best H opening words like HEART and HOUSE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with h",

@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With N — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With N — Wordle List",
     description: `All ${total} five-letter words starting with N, organized for Wordle. See the best N opening words like NOISE and NAIVE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with n",

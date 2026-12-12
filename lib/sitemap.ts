@@ -1,9 +1,15 @@
 import { siteConfig } from '@/config/site'
 import { GUIDE_SLUGS } from '@/data/guides'
 import { getPosts } from '@/lib/getBlogs'
-import { getAllPuzzles } from '@/lib/wordle-daily'
-import { getArchiveSpellingBee } from '@/lib/spelling-bee-daily'
-import { getConnectionsDatePages, getPipsDatePages, getStrandsDatePages } from '@/lib/date-pages'
+import { getAllPuzzles, getTodayDateString } from '@/lib/wordle-daily'
+import { getArchiveSpellingBee, getSpellingBeeTodayDateString } from '@/lib/spelling-bee-daily'
+import {
+  DATE_PAGE_INDEX_WINDOW_DAYS,
+  getConnectionsDatePages,
+  getPipsDatePages,
+  getStrandsDatePages,
+  isDatePageExpired,
+} from '@/lib/date-pages'
 import type { MetadataRoute } from 'next'
 import fs from 'fs/promises'
 import matter from 'gray-matter'
@@ -16,7 +22,7 @@ type LastModifiedKind = 'site' | 'puzzle' | 'blog' | 'legal' | 'about' | 'contac
 
 const FALLBACK_LAST_MODIFIED = new Date('2024-01-01T00:00:00Z')
 const STATIC_CONTENT_LAST_MODIFIED = new Date('2026-02-13T00:00:00Z')
-const DEFAULT_DAILY_PUZZLE_LOOKBACK_DAYS = 365
+const DEFAULT_DAILY_PUZZLE_LOOKBACK_DAYS = DATE_PAGE_INDEX_WINDOW_DAYS
 const DEFAULT_DAILY_PUZZLE_MAX_URLS = 5000
 
 const staticPageRules: Record<string, { changeFrequency: ChangeFrequency; lastModifiedKind: LastModifiedKind }> = {
@@ -106,17 +112,12 @@ async function getContentLastUpdated(contentDirName: string, fallback: Date): Pr
 
 function getRecentDailyPuzzles(
   puzzles: Array<{ date: string }>,
+  today: string,
   limitDays: number,
   maxUrls: number
 ) {
-  const cutoffDate = new Date()
-  cutoffDate.setUTCDate(cutoffDate.getUTCDate() - limitDays)
-
   return puzzles
-    .filter(puzzle => {
-      const puzzleDate = new Date(`${puzzle.date}T00:00:00Z`)
-      return !Number.isNaN(puzzleDate.getTime()) && puzzleDate >= cutoffDate
-    })
+    .filter(puzzle => !isDatePageExpired(puzzle.date, today, limitDays))
     .slice(-maxUrls)
 }
 
@@ -195,8 +196,10 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
     '/spelling-bee-unlimited': 0.85,
   }
 
+  const today = getTodayDateString()
+  const beeToday = getSpellingBeeTodayDateString()
   const allPuzzles = getAllPuzzles()
-  const dailyPuzzles = getRecentDailyPuzzles(allPuzzles, dailyPuzzleLookbackDays, dailyPuzzleMaxUrls)
+  const dailyPuzzles = getRecentDailyPuzzles(allPuzzles, today, dailyPuzzleLookbackDays, dailyPuzzleMaxUrls)
   const puzzleModifiedDates = allPuzzles
     .map(p => new Date(`${p.date}T12:00:00Z`))
     .filter(date => !Number.isNaN(date.getTime()))
@@ -246,6 +249,7 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 
   const spellingBeePages = getRecentDailyPuzzles(
     getArchiveSpellingBee(),
+    beeToday,
     dailyPuzzleLookbackDays,
     dailyPuzzleMaxUrls
   ).map(p => ({
@@ -255,20 +259,35 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }))
 
-  // Per-date Connections / Strands pages (only from data/date-pages.json on).
-  const connectionsDatePages = getConnectionsDatePages().map(p => ({
+  // Per-date Connections / Strands / Pips pages (recent indexable window only).
+  const connectionsDatePages = getRecentDailyPuzzles(
+    getConnectionsDatePages(),
+    today,
+    dailyPuzzleLookbackDays,
+    dailyPuzzleMaxUrls
+  ).map(p => ({
     url: `${siteUrl}/connections-answers/${p.date}`,
     lastModified: new Date(`${p.date}T12:00:00Z`),
     changeFrequency: 'yearly' as ChangeFrequency,
     priority: 0.6,
   }))
-  const pipsDatePages = getPipsDatePages().map(p => ({
+  const pipsDatePages = getRecentDailyPuzzles(
+    getPipsDatePages(),
+    today,
+    dailyPuzzleLookbackDays,
+    dailyPuzzleMaxUrls
+  ).map(p => ({
     url: `${siteUrl}/pips-answers/${p.date}`,
     lastModified: new Date(`${p.date}T12:00:00Z`),
     changeFrequency: 'yearly' as ChangeFrequency,
     priority: 0.6,
   }))
-  const strandsDatePages = getStrandsDatePages().map(p => ({
+  const strandsDatePages = getRecentDailyPuzzles(
+    getStrandsDatePages(),
+    today,
+    dailyPuzzleLookbackDays,
+    dailyPuzzleMaxUrls
+  ).map(p => ({
     url: `${siteUrl}/strands-answers/${p.date}`,
     lastModified: new Date(`${p.date}T12:00:00Z`),
     changeFrequency: 'yearly' as ChangeFrequency,

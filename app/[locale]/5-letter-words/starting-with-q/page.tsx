@@ -20,7 +20,7 @@ export async function generateMetadata({
   const { total } = letterStats(content.letter);
   return constructMetadata({
     page: "WordList",
-    title: "5 Letter Words Starting With Q — Wordle Word List & Hints",
+    title: "5 Letter Words Starting With Q — Wordle List",
     description: `All ${total} five-letter words starting with Q, organized for Wordle. See the best Q opening words like QUIET and QUITE, past answers, and definitions. Updated daily.`,
     keywords: [
       "5 letter words starting with q",
