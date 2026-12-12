@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:06:05.769Z",
+  "lastUpdated": "2026-12-12T05:06:03.257Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25409,6 +25409,30 @@
         "VENPAC",
         "LTYDRH",
         "LARDDE"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": 1015,
+      "editor": "Tracy Bennett",
+      "clue": "How thoughtless",
+      "spangram": "ITSANOBRAINER",
+      "themeWords": [
+        "ANEMONE",
+        "BACTERIUM",
+        "JELLYFISH",
+        "MUMMY",
+        "SNAIL"
+      ],
+      "board": [
+        "ONEENI",
+        "MALIRA",
+        "ENSAHR",
+        "JENFSB",
+        "ILLYIO",
+        "MTSANY",
+        "UREBMM",
+        "ITCAUM"
       ]
     }
   ]

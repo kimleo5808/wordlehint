@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:06:05.188Z",
+  "lastUpdated": "2026-12-12T05:06:02.654Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60157,6 +60157,53 @@
             "HIGHBROW",
             "URCHIN",
             "VERMOUTH"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": 1281,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "\"BYE!\"",
+          "words": [
+            "CHEERIO",
+            "LATER",
+            "PEACE",
+            "TOODLES"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "FACADE",
+          "words": [
+            "COVER",
+            "DISGUISE",
+            "FRONT",
+            "SCREEN"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "THINGS WITH FOAMY TOPS",
+          "words": [
+            "BEER",
+            "BUBBLE BATH",
+            "CAPPUCCINO",
+            "WHITECAP"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "KINDS OF GOGGLES",
+          "words": [
+            "NIGHT VISION",
+            "SAFETY",
+            "SKI",
+            "SWIMMING"
           ]
         }
       ]

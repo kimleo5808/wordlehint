@@ -1676,6 +1676,7 @@
   },
   "codeine": null,
   "codicil": null,
+  "codified": null,
   "codon": null,
   "coed": {
     "definition": "A young woman who attends college.",
@@ -1699,6 +1700,9 @@
     "definition": "An anadromus and semelparous salmon, Oncorhynchus kisutch, found in the coastal regions of the northern Pacific Ocean, used as a symbol by several Native American tribes.",
     "partOfSpeech": "noun"
   },
+  "coif": null,
+  "coifed": null,
+  "coiffed": null,
   "coil": {
     "definition": "Something wound in the form of a helix or spiral.",
     "partOfSpeech": "noun"
@@ -1743,9 +1747,11 @@
     "partOfSpeech": "noun"
   },
   "coma": null,
+  "comedic": null,
   "comic": null,
   "comma": null,
   "commit": null,
+  "commodified": null,
   "concave": null,
   "conceal": null,
   "concede": null,
@@ -2524,6 +2530,7 @@
     "definition": "Someone who selects according to the eclectic method.",
     "partOfSpeech": "noun"
   },
+  "ecocide": null,
   "eddied": null,
   "eddy": null,
   "edge": {
@@ -2539,6 +2546,7 @@
     "partOfSpeech": "verb"
   },
   "edible": null,
+  "edifice": null,
   "edified": null,
   "edit": null,
   "edited": null,
@@ -2890,6 +2898,7 @@
     "partOfSpeech": "adjective"
   },
   "fief": null,
+  "fiefdom": null,
   "field": {
     "definition": "A land area free of woodland, cities, and towns; open country.",
     "partOfSpeech": "noun"
@@ -3009,6 +3018,7 @@
   "foam": null,
   "foamily": null,
   "foamy": null,
+  "foci": null,
   "foil": null,
   "foiled": null,
   "fold": {
@@ -3769,6 +3779,7 @@
   "iconic": null,
   "idea": null,
   "ideal": null,
+  "idiom": null,
   "idiot": null,
   "idle": null,
   "idled": null,
@@ -4806,6 +4817,8 @@
   "mechanic": null,
   "media": null,
   "medial": null,
+  "medic": null,
+  "medico": null,
   "medieval": null,
   "meet": {
     "definition": "A sports competition, especially for track and field (a track meet) or swimming (a swim meet).",
@@ -4859,6 +4872,7 @@
     "partOfSpeech": "noun"
   },
   "mica": null,
+  "mice": null,
   "micro": null,
   "middle": null,
   "midge": {
@@ -4874,6 +4888,7 @@
     "partOfSpeech": "noun"
   },
   "miff": null,
+  "miffed": null,
   "miking": null,
   "mild": null,
   "mile": {
@@ -4912,6 +4927,7 @@
     "definition": "To mimic.",
     "partOfSpeech": "verb"
   },
+  "mimeo": null,
   "mimic": null,
   "mimicking": null,
   "miming": {
@@ -5022,6 +5038,7 @@
   "mobile": null,
   "mobilize": null,
   "mochi": null,
+  "modified": null,
   "mogul": {
     "definition": "A rich or powerful person; a magnate.",
     "partOfSpeech": "noun"
@@ -5509,6 +5526,7 @@
     "definition": "To hurt the feelings of; to displease; to make angry; to insult.",
     "partOfSpeech": "verb"
   },
+  "office": null,
   "offload": null,
   "offtrack": null,
   "ogee": null,

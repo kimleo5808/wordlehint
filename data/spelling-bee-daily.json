@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:06:06.353Z",
+  "lastUpdated": "2026-12-12T05:06:03.952Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -68953,6 +68953,71 @@
         "uncut",
         "uneaten",
         "untune"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-13",
+      "id": 11190,
+      "centerLetter": "i",
+      "outerLetters": [
+        "c",
+        "d",
+        "e",
+        "f",
+        "m",
+        "o"
+      ],
+      "pangrams": [
+        "commodified"
+      ],
+      "answers": [
+        "cocci",
+        "codified",
+        "coif",
+        "coifed",
+        "coiffed",
+        "comedic",
+        "comic",
+        "commodified",
+        "decide",
+        "decided",
+        "defied",
+        "deice",
+        "deiced",
+        "deicide",
+        "deified",
+        "dice",
+        "diced",
+        "died",
+        "dime",
+        "dimmed",
+        "diode",
+        "ecocide",
+        "eddied",
+        "edifice",
+        "edified",
+        "fief",
+        "fiefdom",
+        "fife",
+        "fifed",
+        "foci",
+        "foodie",
+        "iced",
+        "idiom",
+        "iodide",
+        "medic",
+        "medico",
+        "mice",
+        "midi",
+        "miff",
+        "miffed",
+        "mime",
+        "mimed",
+        "mimeo",
+        "mimic",
+        "modified",
+        "office"
       ],
       "editor": "Sam Ezersky"
     }
