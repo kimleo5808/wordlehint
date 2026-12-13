@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:06:03.257Z",
+  "lastUpdated": "2026-12-13T05:06:06.484Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25433,6 +25433,30 @@
         "MTSANY",
         "UREBMM",
         "ITCAUM"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "id": 1016,
+      "editor": "Tracy Bennett",
+      "clue": "Keep on the sunny side",
+      "spangram": "LOOKFORWARD",
+      "themeWords": [
+        "CHEERY",
+        "HOPEFUL",
+        "OPTIMISTIC",
+        "POSITIVE",
+        "UPBEAT"
+      ],
+      "board": [
+        "MITPDR",
+        "IEEHOA",
+        "SRCTRW",
+        "TYAFOE",
+        "ICEKVO",
+        "PBOIHP",
+        "UOTIFE",
+        "LPOSUL"
       ]
     }
   ]
