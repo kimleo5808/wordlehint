@@ -514,6 +514,7 @@
   "atom": null,
   "atomic": null,
   "atomization": null,
+  "atonal": null,
   "atop": null,
   "atria": null,
   "atrial": null,
@@ -4088,6 +4089,7 @@
   "joined": null,
   "joint": null,
   "jointed": null,
+  "kapok": null,
   "kappa": null,
   "karat": {
     "definition": "A unit of fineness or concentration of gold equalling 1/24 part of gold in an alloy.",
@@ -4175,8 +4177,13 @@
   "knelled": null,
   "knelt": null,
   "knit": null,
+  "knoll": null,
+  "knot": null,
   "knuckle": null,
   "knuckled": null,
+  "koala": null,
+  "koan": null,
+  "kola": null,
   "kook": {
     "definition": "An eccentric, strange or crazy person.",
     "partOfSpeech": "noun"
@@ -4246,6 +4253,7 @@
   "lapel": null,
   "lapidary": null,
   "lapping": null,
+  "laptop": null,
   "lard": null,
   "largo": {
     "definition": "A very slow tempo",
@@ -4555,6 +4563,7 @@
   "lone": null,
   "lonely": null,
   "loofa": null,
+  "look": null,
   "loom": null,
   "loon": null,
   "loony": null,
@@ -5724,6 +5733,7 @@
     "partOfSpeech": "noun"
   },
   "palming": null,
+  "palooka": null,
   "palp": null,
   "palpable": null,
   "pampa": null,
@@ -5986,12 +5996,14 @@
   "plait": null,
   "plan": null,
   "planing": null,
+  "plankton": null,
   "planning": null,
   "plant": null,
   "plantain": null,
   "plat": null,
   "plateau": null,
   "plateful": null,
+  "platoon": null,
   "play": null,
   "plea": null,
   "pleb": null,
@@ -6000,6 +6012,7 @@
   "pliant": null,
   "plie": null,
   "plied": null,
+  "plonk": null,
   "plop": null,
   "plot": null,
   "plover": {
@@ -6021,6 +6034,7 @@
   "pointing": null,
   "pole": null,
   "polio": null,
+  "polka": null,
   "poll": null,
   "pollen": null,
   "polo": null,
@@ -6495,6 +6509,7 @@
   "tall": null,
   "tallit": null,
   "tally": null,
+  "talon": null,
   "tamari": null,
   "tame": null,
   "taming": {
@@ -6889,6 +6904,7 @@
     "definition": "Petroica macrocephala, the miromiro or New Zealand tit, a bird of the Petroicidae (Australasian robin) family.",
     "partOfSpeech": "noun"
   },
+  "tonal": null,
   "tone": null,
   "tong": {
     "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
@@ -6907,6 +6923,7 @@
   "tonnage": null,
   "tonne": null,
   "tony": null,
+  "took": null,
   "tool": {
     "definition": "A mechanical device intended to make a task easier.",
     "partOfSpeech": "noun"
@@ -6935,6 +6952,7 @@
   "tootle": null,
   "tope": null,
   "toping": null,
+  "topknot": null,
   "topology": null,
   "topping": null,
   "topple": null,
