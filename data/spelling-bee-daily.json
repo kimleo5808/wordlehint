@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T05:06:04.853Z",
+  "lastUpdated": "2026-12-15T05:06:04.139Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69161,6 +69161,45 @@
         "toot",
         "topknot",
         "total"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-16",
+      "id": 28199,
+      "centerLetter": "w",
+      "outerLetters": [
+        "d",
+        "h",
+        "i",
+        "l",
+        "o",
+        "t"
+      ],
+      "pangrams": [
+        "withhold"
+      ],
+      "answers": [
+        "hollow",
+        "howl",
+        "twilit",
+        "twill",
+        "twit",
+        "whit",
+        "widow",
+        "widowhood",
+        "width",
+        "wild",
+        "wildwood",
+        "will",
+        "willow",
+        "wilt",
+        "with",
+        "withhold",
+        "wood",
+        "woohoo",
+        "wool",
+        "woot"
       ],
       "editor": "Sam Ezersky"
     }

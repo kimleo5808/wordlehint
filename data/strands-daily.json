@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T05:06:04.037Z",
+  "lastUpdated": "2026-12-15T05:06:03.457Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25481,6 +25481,30 @@
         "SADQHM",
         "MIEITI",
         "PLUNRB"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "id": 1018,
+      "editor": "Tracy Bennett",
+      "clue": "Door-to-door delivery",
+      "spangram": "MAILCARRIER",
+      "themeWords": [
+        "FLYER",
+        "LETTER",
+        "MAGAZINE",
+        "PENNYSAVER",
+        "POSTCARD"
+      ],
+      "board": [
+        "RELETT",
+        "SIAGAE",
+        "AYRZMR",
+        "VNRINE",
+        "ENARLF",
+        "RECEYP",
+        "PILASO",
+        "MADRCT"
       ]
     }
   ]

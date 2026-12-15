@@ -3651,6 +3651,7 @@
     "definition": "A hollow place or cavity; an excavation; a pit; an opening in or through a solid body, a fabric, etc.; a perforation; a rent; a fissure.",
     "partOfSpeech": "noun"
   },
+  "hollow": null,
   "holly": null,
   "holt": {
     "definition": "A small piece of woodland or a woody hill; a copse.",
@@ -3741,6 +3742,7 @@
     "definition": "A wife, a midwife.",
     "partOfSpeech": "noun"
   },
+  "howl": null,
   "huddle": null,
   "huddled": null,
   "hued": null,
@@ -7118,6 +7120,8 @@
     "definition": "A small thin branch of a tree or bush.",
     "partOfSpeech": "noun"
   },
+  "twilit": null,
+  "twill": null,
   "twit": {
     "definition": "A reproach, gibe or taunt.",
     "partOfSpeech": "noun"
@@ -7481,12 +7485,20 @@
   "white": null,
   "whooping": null,
   "whopping": null,
+  "widow": null,
+  "widowhood": null,
+  "width": null,
   "wigging": null,
   "wight": {
     "definition": "A living creature, especially a human being.",
     "partOfSpeech": "noun"
   },
+  "wild": null,
   "wildland": null,
+  "wildwood": null,
+  "will": null,
+  "willow": null,
+  "wilt": null,
   "windpipe": null,
   "wing": null,
   "winging": null,
@@ -7500,6 +7512,7 @@
     "definition": "Along, together with others, in a group, etc.",
     "partOfSpeech": "adverb"
   },
+  "withhold": null,
   "witty": {
     "definition": "Wise, having good judgement.",
     "partOfSpeech": "adjective"
@@ -7523,6 +7536,7 @@
   "wooed": null,
   "woohoo": null,
   "wooing": null,
+  "wool": null,
   "woot": null,
   "worrywart": {
     "definition": "A person who worries excessively, especially about unimportant matters.",
