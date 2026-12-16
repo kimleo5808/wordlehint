@@ -1649,7 +1649,9 @@
     "definition": "The complex, spirally coiled, tapered cavity of the inner ear in which sound vibrations are converted into nerve impulses.",
     "partOfSpeech": "noun"
   },
+  "cock": null,
   "cockatoo": null,
+  "cocked": null,
   "cocoa": {
     "definition": "The dried and partially fermented fatty seeds of the cacao tree from which chocolate is made.",
     "partOfSpeech": "noun"
@@ -1717,6 +1719,7 @@
   "coined": null,
   "coir": null,
   "coital": null,
+  "coke": null,
   "cola": {
     "definition": "The kola plant, genus Cola, famous for its nut, or one of these nuts.",
     "partOfSpeech": "noun"
@@ -1781,6 +1784,8 @@
   "conic": null,
   "conjoin": null,
   "conjoined": null,
+  "conk": null,
+  "conked": null,
   "connect": null,
   "connected": null,
   "conned": null,
@@ -1798,6 +1803,8 @@
   "convene": null,
   "convo": null,
   "cooed": null,
+  "cook": null,
+  "cooked": null,
   "cool": {
     "definition": "A moderate or refreshing state of cold; moderate temperature of the air between hot and cold; coolness.",
     "partOfSpeech": "noun"
@@ -1894,6 +1901,8 @@
     "definition": "To raise to the third power; to determine the result of multiplying by itself twice.",
     "partOfSpeech": "verb"
   },
+  "cuckoo": null,
+  "cuckooed": null,
   "cuddle": {
     "definition": "A snuggle; an affectionate embrace, often given to family members and close friends.",
     "partOfSpeech": "noun"
@@ -2160,6 +2169,8 @@
     "definition": "A textile often made of cotton with a distinct diagonal pattern.",
     "partOfSpeech": "noun"
   },
+  "denounce": null,
+  "denounced": null,
   "dentin": null,
   "dentition": null,
   "denude": null,
@@ -2307,6 +2318,8 @@
   "djinn": null,
   "djinni": null,
   "docent": null,
+  "dock": null,
+  "docked": null,
   "doctor": null,
   "dodge": null,
   "dodged": null,
@@ -2492,6 +2505,7 @@
   "dulled": null,
   "dumdum": null,
   "dump": null,
+  "dunce": null,
   "dune": null,
   "dung": {
     "definition": "Manure; animal excrement.",
@@ -4179,6 +4193,8 @@
   "knelled": null,
   "knelt": null,
   "knit": null,
+  "knock": null,
+  "knocked": null,
   "knoll": null,
   "knot": null,
   "knuckle": null,
@@ -5382,6 +5398,8 @@
     "definition": "To make something become nothing; to reject or cancel.",
     "partOfSpeech": "verb"
   },
+  "nock": null,
+  "nocked": null,
   "nodded": {
     "definition": "To incline the head up and down, as to indicate agreement.",
     "partOfSpeech": "verb"
@@ -5647,6 +5665,7 @@
     "definition": "Property; possession",
     "partOfSpeech": "noun"
   },
+  "ounce": null,
   "outboard": {
     "definition": "An outboard motor.",
     "partOfSpeech": "noun"
@@ -7152,11 +7171,15 @@
     "definition": "To open (something) by undoing its buttons.",
     "partOfSpeech": "verb"
   },
+  "unceded": null,
   "uncheck": null,
   "unchecked": null,
   "uncle": null,
   "unclench": null,
+  "uncock": null,
+  "uncocked": null,
   "uncoil": null,
+  "uncooked": null,
   "uncool": null,
   "uncuff": null,
   "uncuffed": null,
@@ -7172,6 +7195,8 @@
     "definition": "An operation that reverses a previous action.",
     "partOfSpeech": "noun"
   },
+  "undock": null,
+  "undocked": null,
   "undoing": null,
   "undue": null,
   "uneaten": null,

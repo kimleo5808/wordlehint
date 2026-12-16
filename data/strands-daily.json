@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T05:06:03.457Z",
+  "lastUpdated": "2026-12-16T05:06:05.812Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25505,6 +25505,30 @@
         "RECEYP",
         "PILASO",
         "MADRCT"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "id": 1019,
+      "editor": "Tracy Bennett",
+      "clue": "What a breeze!",
+      "spangram": "EASYDOESIT",
+      "themeWords": [
+        "CLEAR",
+        "EFFORTLESS",
+        "ELEMENTARY",
+        "OBVIOUS",
+        "SIMPLE"
+      ],
+      "board": [
+        "EACLRS",
+        "OSYEAU",
+        "FRDVIO",
+        "FTOEBO",
+        "ELRSIT",
+        "EALYPE",
+        "STEEML",
+        "SNEMSI"
       ]
     }
   ]
