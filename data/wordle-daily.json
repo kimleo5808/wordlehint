@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:06:04.539Z",
+  "lastUpdated": "2026-12-17T05:06:00.835Z",
   "puzzles": [
     {
       "date": "2021-06-19",
@@ -12047,6 +12047,12 @@
       "date": "2026-12-17",
       "id": 2007,
       "answer": "VROOM",
+      "editor": "Tracy Bennett"
+    },
+    {
+      "date": "2026-12-18",
+      "id": 2008,
+      "answer": "TREAD",
       "editor": "Tracy Bennett"
     }
   ]

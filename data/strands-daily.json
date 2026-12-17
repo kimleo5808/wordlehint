@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:06:05.812Z",
+  "lastUpdated": "2026-12-17T05:06:01.721Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25529,6 +25529,31 @@
         "EALYPE",
         "STEEML",
         "SNEMSI"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "id": 1020,
+      "editor": "Tracy Bennett",
+      "clue": "Best. News. Ever.",
+      "spangram": "HALLELUJAHCHORUS",
+      "themeWords": [
+        "BRAVO",
+        "HUZZAH",
+        "WOOHOO",
+        "WOWZA",
+        "YAHOO",
+        "ZOWIE"
+      ],
+      "board": [
+        "HALLWO",
+        "WOZEHO",
+        "IUHLOO",
+        "EZJUAZ",
+        "ZBAHWW",
+        "ARHCYO",
+        "HAOSHA",
+        "VORUOO"
       ]
     }
   ]

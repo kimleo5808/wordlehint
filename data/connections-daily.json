@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:06:05.177Z",
+  "lastUpdated": "2026-12-17T05:06:01.294Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60392,6 +60392,53 @@
             "HOPSCOTCH",
             "REDRUM",
             "VIRGIN"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "id": 1286,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "RELATING TO SOUND",
+          "words": [
+            "ACOUSTIC",
+            "AUDIO",
+            "PHONIC",
+            "SONIC"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "GYMNASTICS APPARATUS",
+          "words": [
+            "BARS",
+            "BEAM",
+            "HORSE",
+            "RINGS"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "PARTS OF A TAILCOAT",
+          "words": [
+            "COLLAR",
+            "CUFFS",
+            "LAPELS",
+            "TAILS"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "BRASS ___",
+          "words": [
+            "BAND",
+            "KNUCKLES",
+            "MONKEY",
+            "TACKS"
           ]
         }
       ]

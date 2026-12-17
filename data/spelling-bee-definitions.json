@@ -241,6 +241,7 @@
   "allay": null,
   "allayed": null,
   "allied": null,
+  "allocator": null,
   "allot": {
     "definition": "To distribute or apportion by (or as if by) lot.",
     "partOfSpeech": "verb"
@@ -257,6 +258,7 @@
   },
   "aloof": null,
   "alpaca": null,
+  "altar": null,
   "alto": {
     "definition": "A musical part or section higher than tenor and lower than soprano, formerly the part that performed a countermelody above the tenor or main melody.",
     "partOfSpeech": "noun"
@@ -402,6 +404,7 @@
     "definition": "The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of the arterial system.",
     "partOfSpeech": "noun"
   },
+  "aortal": null,
   "aortic": null,
   "apace": null,
   "apart": null,
@@ -1286,6 +1289,7 @@
   "cardio": null,
   "cardioid": null,
   "caring": null,
+  "carol": null,
   "carom": null,
   "carp": null,
   "carpal": null,
@@ -1627,6 +1631,7 @@
     "definition": "The flap at the back of a coat that hangs down, sometimes below the waist.",
     "partOfSpeech": "noun"
   },
+  "cobalt": null,
   "cobble": {
     "definition": "A cobblestone.",
     "partOfSpeech": "noun"
@@ -1733,6 +1738,10 @@
     "definition": "Severe pains that grip the abdomen or the disease that causes such pains (due to intestinal or bowel-related problems).",
     "partOfSpeech": "noun"
   },
+  "collab": null,
+  "collaborator": null,
+  "collar": null,
+  "collator": null,
   "colleen": null,
   "colloid": null,
   "colloidal": null,
@@ -1748,6 +1757,7 @@
     "definition": "A governmental unit created on land of another country owned by colonists from a country.",
     "partOfSpeech": "noun"
   },
+  "color": null,
   "colt": {
     "definition": "A young male horse.",
     "partOfSpeech": "noun"
@@ -1820,10 +1830,13 @@
   },
   "copay": null,
   "copy": null,
+  "coral": null,
   "cord": {
     "definition": "A harmonic set of three or more notes that is heard as if sounding simultaneously.",
     "partOfSpeech": "noun"
   },
+  "corolla": null,
+  "corral": null,
   "corrida": null,
   "corridor": {
     "definition": "A narrow hall or passage with rooms leading off it, as in a building or in a railway carriage.",
@@ -4546,6 +4559,7 @@
     "partOfSpeech": "noun"
   },
   "locale": null,
+  "locator": null,
   "loch": {
     "definition": "A lake.",
     "partOfSpeech": "noun"
@@ -6382,6 +6396,7 @@
   "robbing": null,
   "robin": null,
   "robing": null,
+  "robocall": null,
   "robot": {
     "definition": "A machine built to carry out some complex task or group of tasks by physically moving, especially one which can be programmed.",
     "partOfSpeech": "noun"
@@ -6949,6 +6964,7 @@
     "definition": "A mechanical device intended to make a task easier.",
     "partOfSpeech": "noun"
   },
+  "toolbar": null,
   "toon": {
     "definition": "A cartoon, especially an animated television show.",
     "partOfSpeech": "noun"
@@ -7068,6 +7084,7 @@
   "trivia": null,
   "trivial": null,
   "trod": null,
+  "troll": null,
   "troop": null,
   "trophy": null,
   "trot": {
