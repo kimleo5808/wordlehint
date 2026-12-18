@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:06:01.294Z",
+  "lastUpdated": "2026-12-18T05:06:20.204Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60439,6 +60439,53 @@
             "KNUCKLES",
             "MONKEY",
             "TACKS"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "id": 1287,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "OPEN PUBLIC SPACES",
+          "words": [
+            "COMMON",
+            "GREEN",
+            "QUAD",
+            "SQUARE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "SOCIAL MEDIA PIC ADD-ONS",
+          "words": [
+            "CAPTION",
+            "FILTER",
+            "STICKER",
+            "TAG"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "RUMMAGE (AROUND)",
+          "words": [
+            "FERRET",
+            "FISH",
+            "FUMBLE",
+            "ROOT"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+          "words": [
+            "AQUARIUM",
+            "ARIEL",
+            "CANCEL",
+            "LEG"
           ]
         }
       ]

@@ -4870,6 +4870,7 @@
     "definition": "A sports competition, especially for track and field (a track meet) or swimming (a swim meet).",
     "partOfSpeech": "noun"
   },
+  "meetup": null,
   "melee": {
     "definition": "A battle fought at close range; hand-to-hand combat; brawling.",
     "partOfSpeech": "noun"
@@ -5349,6 +5350,7 @@
   },
   "neocon": null,
   "neon": null,
+  "nepenthe": null,
   "nerve": {
     "definition": "A bundle of neurons with their connective tissue sheaths, blood vessels and lymphatics.",
     "partOfSpeech": "noun"
@@ -6783,6 +6785,7 @@
     "definition": "Someone with an intimidating and unseemly appearance and mannerisms, who treats others violently and roughly, often for hire.",
     "partOfSpeech": "noun"
   },
+  "thump": null,
   "thyme": null,
   "tiara": {
     "definition": "The papal crown.",
@@ -7176,6 +7179,8 @@
   "ulnae": null,
   "ululate": null,
   "umlaut": null,
+  "umpteen": null,
+  "umpteenth": null,
   "unacceptance": null,
   "unapt": null,
   "unban": null,
