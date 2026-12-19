@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T05:06:20.746Z",
+  "lastUpdated": "2026-12-19T05:06:10.035Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25578,6 +25578,30 @@
         "LFIHOE",
         "EIAVES",
         "SNOPGE"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": 1022,
+      "editor": "Tracy Bennett",
+      "clue": "Make the decision",
+      "spangram": "ITSYOURCALL",
+      "themeWords": [
+        "ARBITER",
+        "JUDGE",
+        "MAGISTRATE",
+        "OFFICIAL",
+        "REFEREE"
+      ],
+      "board": [
+        "ITSUDG",
+        "LAYJME",
+        "IIOGAA",
+        "CFUIRT",
+        "OFRSTE",
+        "ETCALL",
+        "RIFERE",
+        "ARBERE"
       ]
     }
   ]

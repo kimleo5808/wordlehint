@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T05:06:20.204Z",
+  "lastUpdated": "2026-12-19T05:06:09.368Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60486,6 +60486,53 @@
             "ARIEL",
             "CANCEL",
             "LEG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "id": 1288,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "BALLPARK AREAS",
+          "words": [
+            "BLEACHERS",
+            "BULLPEN",
+            "DUGOUT",
+            "MOUND"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "LIP MAKEUP FORMATS",
+          "words": [
+            "CRAYON",
+            "GLOSS",
+            "LINER",
+            "STAIN"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+          "words": [
+            "ANGEL",
+            "CLIPPER",
+            "KING",
+            "RAM"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "STARTING WITH MINOR IMPERFECTIONS",
+          "words": [
+            "CHIPMUNK",
+            "DENTIST",
+            "DINGHY",
+            "NICKEL"
           ]
         }
       ]

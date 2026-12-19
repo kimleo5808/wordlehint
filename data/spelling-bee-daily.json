@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T05:06:21.419Z",
+  "lastUpdated": "2026-12-19T05:06:10.776Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69425,6 +69425,75 @@
         "unmet",
         "unmute",
         "untune"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-20",
+      "id": 11080,
+      "centerLetter": "e",
+      "outerLetters": [
+        "a",
+        "g",
+        "h",
+        "i",
+        "n",
+        "p"
+      ],
+      "pangrams": [
+        "happening",
+        "heaping"
+      ],
+      "answers": [
+        "agape",
+        "ageing",
+        "apnea",
+        "egging",
+        "engage",
+        "engaging",
+        "engine",
+        "epee",
+        "gage",
+        "gape",
+        "gene",
+        "genie",
+        "genii",
+        "ghee",
+        "happen",
+        "happening",
+        "heap",
+        "heaping",
+        "heinie",
+        "henge",
+        "henna",
+        "hennaing",
+        "hinge",
+        "hippie",
+        "inane",
+        "innie",
+        "nape",
+        "neap",
+        "neigh",
+        "neighing",
+        "nene",
+        "nine",
+        "ninepin",
+        "paean",
+        "page",
+        "pane",
+        "peahen",
+        "peeing",
+        "peen",
+        "peep",
+        "peeping",
+        "pegging",
+        "penne",
+        "penning",
+        "pepping",
+        "phage",
+        "pigpen",
+        "pine",
+        "pipe"
       ],
       "editor": "Sam Ezersky"
     }

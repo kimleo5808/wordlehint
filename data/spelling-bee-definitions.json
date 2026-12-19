@@ -169,6 +169,7 @@
   },
   "agate": null,
   "aged": null,
+  "ageing": null,
   "agenda": null,
   "agent": null,
   "aging": null,
@@ -2731,6 +2732,7 @@
   },
   "engage": null,
   "engaged": null,
+  "engaging": null,
   "engine": {
     "definition": "A large construction used in warfare, such as a battering ram, catapult etc.",
     "partOfSpeech": "noun"
@@ -3497,6 +3499,7 @@
   "hang": null,
   "hanging": null,
   "happen": null,
+  "happening": null,
   "happy": null,
   "hardhat": {
     "definition": "A helmet, usually made from rigid plastic, used on construction sites to protect the head from falling objects.",
@@ -3567,6 +3570,7 @@
   },
   "heap": null,
   "heaped": null,
+  "heaping": null,
   "heat": {
     "definition": "Thermal energy.",
     "partOfSpeech": "noun"
@@ -3628,6 +3632,7 @@
     "partOfSpeech": "noun"
   },
   "hennaed": null,
+  "hennaing": null,
   "heptad": null,
   "hewing": null,
   "hewn": null,
@@ -5899,6 +5904,7 @@
   "pewee": null,
   "peyote": null,
   "pfft": null,
+  "phage": null,
   "pharaoh": null,
   "phat": null,
   "phonily": null,
