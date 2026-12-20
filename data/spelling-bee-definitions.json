@@ -293,6 +293,7 @@
     "definition": "Amniocentesis",
     "partOfSpeech": "noun"
   },
+  "amok": null,
   "amoral": null,
   "amorally": null,
   "amour": null,
@@ -361,6 +362,7 @@
     "definition": "Straight away; at once.",
     "partOfSpeech": "adverb"
   },
+  "anorak": null,
   "anoxia": null,
   "antarctic": {
     "definition": "Of, from, or pertaining to Antarctica and the south polar regions.",
@@ -4129,6 +4131,7 @@
     "definition": "A unit of fineness or concentration of gold equalling 1/24 part of gold in an alloy.",
     "partOfSpeech": "noun"
   },
+  "karma": null,
   "kart": {
     "definition": "A go-cart.",
     "partOfSpeech": "noun"
@@ -4215,6 +4218,8 @@
   "knocked": null,
   "knoll": null,
   "knot": null,
+  "know": null,
+  "known": null,
   "knuckle": null,
   "knuckled": null,
   "koala": null,
@@ -4228,6 +4233,9 @@
     "definition": "Eccentric, strange, or foolish; crazy or insane; kookish.",
     "partOfSpeech": "adjective"
   },
+  "korma": null,
+  "krona": null,
+  "kronor": null,
   "kudu": null,
   "labia": null,
   "labial": null,
@@ -4725,6 +4733,7 @@
     "definition": "The act of forming, causing, or constituting; workmanship; construction.",
     "partOfSpeech": "noun"
   },
+  "mako": null,
   "malaria": null,
   "malarial": null,
   "mall": null,
@@ -4820,6 +4829,7 @@
   "maraud": null,
   "marital": null,
   "marjoram": null,
+  "mark": null,
   "marm": null,
   "marmot": null,
   "maroon": {
@@ -5117,6 +5127,7 @@
     "definition": "A dialogue between master and student designed to obtain an intuitive truth.",
     "partOfSpeech": "noun"
   },
+  "monk": null,
   "mono": {
     "definition": "A viral infection marked by extreme fatigue, high fever, and swollen lymph nodes.",
     "partOfSpeech": "noun"
@@ -5458,6 +5469,7 @@
   },
   "nonunion": null,
   "nonvoting": null,
+  "nonwork": null,
   "noob": {
     "definition": "(often pejorative) A newb or newbie; refers to the idea that someone is new to a game, concept, or idea; implying a lack of experience. Also, in some areas the word noob can mean someone is obsessed with things.",
     "partOfSpeech": "noun"
@@ -6308,6 +6320,7 @@
     "definition": "The wife of a rajah.",
     "partOfSpeech": "noun"
   },
+  "rank": null,
   "rant": {
     "definition": "A criticism done by ranting.",
     "partOfSpeech": "noun"
@@ -6420,6 +6433,7 @@
   "romcom": null,
   "rondo": null,
   "rood": null,
+  "rook": null,
   "room": null,
   "roomy": null,
   "root": {
@@ -7570,6 +7584,7 @@
     "definition": "Wise, having good judgement.",
     "partOfSpeech": "adjective"
   },
+  "wonk": null,
   "wood": {
     "definition": "The substance making up the central part of the trunk and branches of a tree. Used as a material for construction, to manufacture various items, etc. or as fuel.",
     "partOfSpeech": "noun"
@@ -7591,6 +7606,10 @@
   "wooing": null,
   "wool": null,
   "woot": null,
+  "work": null,
+  "workman": null,
+  "workroom": null,
+  "workwoman": null,
   "worrywart": {
     "definition": "A person who worries excessively, especially about unimportant matters.",
     "partOfSpeech": "noun"

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T05:06:10.776Z",
+  "lastUpdated": "2026-12-20T05:06:16.049Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69494,6 +69494,49 @@
         "pigpen",
         "pine",
         "pipe"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-21",
+      "id": 22732,
+      "centerLetter": "k",
+      "outerLetters": [
+        "a",
+        "m",
+        "n",
+        "o",
+        "r",
+        "w"
+      ],
+      "pangrams": [
+        "workman",
+        "workwoman"
+      ],
+      "answers": [
+        "amok",
+        "anorak",
+        "karma",
+        "know",
+        "known",
+        "koan",
+        "kook",
+        "korma",
+        "krona",
+        "kronor",
+        "mako",
+        "mark",
+        "monk",
+        "nonwork",
+        "nook",
+        "okra",
+        "rank",
+        "rook",
+        "wonk",
+        "work",
+        "workman",
+        "workroom",
+        "workwoman"
       ],
       "editor": "Sam Ezersky"
     }
