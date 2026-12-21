@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T05:06:15.362Z",
+  "lastUpdated": "2026-12-21T05:06:18.051Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25626,6 +25626,30 @@
         "TNASNF",
         "NEGAGG",
         "IALLON"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "id": 1024,
+      "editor": "Tracy Bennett",
+      "clue": "A funny way to put it",
+      "spangram": "PUNINTENDED",
+      "themeWords": [
+        "INNUENDOS",
+        "JOKES",
+        "QUIPS",
+        "WITTICISMS",
+        "WORDPLAY"
+      ],
+      "board": [
+        "WPUNES",
+        "ORDIOK",
+        "YPLNJI",
+        "DAETUP",
+        "NONQTS",
+        "ESDTCI",
+        "IUEISI",
+        "NNDWMS"
       ]
     }
   ]

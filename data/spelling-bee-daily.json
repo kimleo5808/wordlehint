@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T05:06:16.049Z",
+  "lastUpdated": "2026-12-21T05:06:18.737Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69537,6 +69537,57 @@
         "workman",
         "workroom",
         "workwoman"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-22",
+      "id": 28068,
+      "centerLetter": "i",
+      "outerLetters": [
+        "c",
+        "h",
+        "p",
+        "r",
+        "t",
+        "y"
+      ],
+      "pangrams": [
+        "triptych"
+      ],
+      "answers": [
+        "chic",
+        "chichi",
+        "chip",
+        "chippy",
+        "chirp",
+        "chirpy",
+        "chit",
+        "cirri",
+        "citric",
+        "city",
+        "critic",
+        "cryptic",
+        "hippy",
+        "hitch",
+        "itch",
+        "itchy",
+        "itty",
+        "pipit",
+        "pitch",
+        "pitchy",
+        "pith",
+        "pithy",
+        "pity",
+        "pricy",
+        "pyrrhic",
+        "rich",
+        "thirty",
+        "tipi",
+        "tippy",
+        "trip",
+        "trippy",
+        "triptych"
       ],
       "editor": "Sam Ezersky"
     }

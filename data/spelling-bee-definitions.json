@@ -1457,6 +1457,9 @@
     "partOfSpeech": "noun"
   },
   "chipped": null,
+  "chippy": null,
+  "chirp": null,
+  "chirpy": null,
   "chit": null,
   "chitchat": null,
   "chocoholic": {
@@ -1909,6 +1912,7 @@
   },
   "crouch": null,
   "crouton": null,
+  "cryptic": null,
   "cube": {
     "definition": "A regular polyhedron having six identical square faces.",
     "partOfSpeech": "noun"
@@ -3665,6 +3669,7 @@
   },
   "hippie": null,
   "hippo": null,
+  "hippy": null,
   "hitch": null,
   "hoar": null,
   "hoard": null,
@@ -4108,6 +4113,7 @@
   },
   "italic": null,
   "itch": null,
+  "itchy": null,
   "item": {
     "definition": "A distinct physical object.",
     "partOfSpeech": "noun"
@@ -6035,12 +6041,15 @@
     "partOfSpeech": "noun"
   },
   "pitched": null,
+  "pitchy": null,
   "pitfall": null,
   "pith": null,
+  "pithy": null,
   "pitied": null,
   "piton": null,
   "pitted": null,
   "pitting": null,
+  "pity": null,
   "pivot": null,
   "pivoting": null,
   "place": null,
@@ -6230,6 +6239,7 @@
     "definition": "A pyromaniac",
     "partOfSpeech": "noun"
   },
+  "pyrrhic": null,
   "quaint": null,
   "quant": null,
   "quanta": null,
@@ -6375,6 +6385,7 @@
   },
   "ribbon": null,
   "ribboning": null,
+  "rich": null,
   "ricin": {
     "definition": "An extremely toxic protein extracted from the castor bean.",
     "partOfSpeech": "noun"
@@ -6783,6 +6794,7 @@
     "partOfSpeech": "noun"
   },
   "thinly": null,
+  "thirty": null,
   "thong": {
     "definition": "A strip of leather.",
     "partOfSpeech": "noun"
@@ -6895,6 +6907,7 @@
   "tipped": null,
   "tippet": null,
   "tipping": null,
+  "tippy": null,
   "tiptoe": null,
   "tiptop": null,
   "titan": {
@@ -7104,6 +7117,8 @@
   "trill": null,
   "trim": null,
   "trip": null,
+  "trippy": null,
+  "triptych": null,
   "trivia": null,
   "trivial": null,
   "trod": null,
