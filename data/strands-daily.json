@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T05:06:18.051Z",
+  "lastUpdated": "2026-12-22T05:06:23.322Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25650,6 +25650,32 @@
         "ESDTCI",
         "IUEISI",
         "NNDWMS"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": 1025,
+      "editor": "Tracy Bennett",
+      "clue": "Winter fun",
+      "spangram": "SLEDDING",
+      "themeWords": [
+        "HILL",
+        "MITTENS",
+        "RUNNERS",
+        "SAUCER",
+        "SNOW",
+        "TOBOGGAN",
+        "WHEE"
+      ],
+      "board": [
+        "SRNENS",
+        "LUNRME",
+        "EDSITT",
+        "IHDSUC",
+        "LLWIAE",
+        "BSNHNR",
+        "OOTOEG",
+        "GGANWE"
       ]
     }
   ]

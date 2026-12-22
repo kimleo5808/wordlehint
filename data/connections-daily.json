@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T05:06:17.394Z",
+  "lastUpdated": "2026-12-22T05:06:22.825Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60627,6 +60627,53 @@
             "MOON",
             "RIM",
             "SNAP"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "id": 1291,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "PIECE OF MUSIC",
+          "words": [
+            "CUT",
+            "NUMBER",
+            "SONG",
+            "TRACK"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "ASIAN CURRENCIES",
+          "words": [
+            "DONG",
+            "WON",
+            "YEN",
+            "YUAN"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+          "words": [
+            "HAN",
+            "INDIANA",
+            "JACK",
+            "RICK"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "STARTS OF CITRUS FRUITS",
+          "words": [
+            "CLEMENT",
+            "GRAPE",
+            "ORANG",
+            "TANG"
           ]
         }
       ]
