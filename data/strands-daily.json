@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:06:23.322Z",
+  "lastUpdated": "2026-12-23T05:06:10.506Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25676,6 +25676,30 @@
         "BSNHNR",
         "OOTOEG",
         "GGANWE"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": 1026,
+      "editor": "Tracy Bennett",
+      "clue": "Let's get this straight",
+      "spangram": "DUCKSINAROW",
+      "themeWords": [
+        "METHODICAL",
+        "NEAT",
+        "ORGANIZED",
+        "SYSTEMATIC",
+        "TIDY"
+      ],
+      "board": [
+        "EDODSY",
+        "ZIHICS",
+        "ANTEAT",
+        "GROMLE",
+        "NEITAM",
+        "DACYDI",
+        "UTINTW",
+        "CKSARO"
       ]
     }
   ]

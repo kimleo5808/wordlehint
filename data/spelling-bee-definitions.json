@@ -1450,6 +1450,8 @@
   "chicle": null,
   "chili": null,
   "chill": null,
+  "chime": null,
+  "chimney": null,
   "chin": null,
   "china": null,
   "chinchilla": null,
@@ -1489,6 +1491,7 @@
   "chunked": null,
   "churro": null,
   "chute": null,
+  "chyme": null,
   "ciabatta": null,
   "ciao": {
     "definition": "A greeting or farewell using the word \"ciao\".",
@@ -2682,6 +2685,7 @@
   },
   "embezzle": null,
   "emblem": null,
+  "emcee": null,
   "emend": {
     "definition": "To correct and revise (text or a document).",
     "partOfSpeech": "verb"
@@ -7646,6 +7650,8 @@
   },
   "yappy": null,
   "yeah": null,
+  "yecch": null,
+  "yech": null,
   "yell": null,
   "yelled": null,
   "yelling": null,

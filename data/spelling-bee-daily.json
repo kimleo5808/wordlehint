@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:06:24.040Z",
+  "lastUpdated": "2026-12-23T05:06:11.171Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69637,6 +69637,52 @@
         "thin",
         "tint",
         "toon"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-24",
+      "id": 27877,
+      "centerLetter": "e",
+      "outerLetters": [
+        "c",
+        "h",
+        "i",
+        "m",
+        "n",
+        "y"
+      ],
+      "pangrams": [
+        "chimney"
+      ],
+      "answers": [
+        "chime",
+        "chimney",
+        "chyme",
+        "emcee",
+        "eminence",
+        "enemy",
+        "heinie",
+        "heme",
+        "hence",
+        "henchmen",
+        "hymen",
+        "icemen",
+        "imminence",
+        "innie",
+        "meme",
+        "mice",
+        "mien",
+        "mime",
+        "mince",
+        "mine",
+        "nene",
+        "nice",
+        "niche",
+        "niece",
+        "nine",
+        "yecch",
+        "yech"
       ],
       "editor": "Sam Ezersky"
     }

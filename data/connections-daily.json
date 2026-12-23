@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:06:22.825Z",
+  "lastUpdated": "2026-12-23T05:06:09.895Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60674,6 +60674,53 @@
             "GRAPE",
             "ORANG",
             "TANG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "id": 1292,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "STRETCH OF TIME",
+          "words": [
+            "CHAPTER",
+            "PERIOD",
+            "PHASE",
+            "STAGE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "THINGS CALCULATED IN GEOMETRY",
+          "words": [
+            "ANGLE",
+            "AREA",
+            "LENGTH",
+            "VOLUME"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "BREADMAKING VERBS",
+          "words": [
+            "BAKE",
+            "KNEAD",
+            "PROOF",
+            "SCORE"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+          "words": [
+            "CLOCKWISE",
+            "INSPIRATIONAL",
+            "MASSAGE",
+            "ULTRASOUND"
           ]
         }
       ]
