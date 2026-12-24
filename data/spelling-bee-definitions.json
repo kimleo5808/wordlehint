@@ -60,6 +60,7 @@
     "definition": "Agreement or concurrence of opinion, will, or action.",
     "partOfSpeech": "noun"
   },
+  "accrual": null,
   "aced": null,
   "acetate": null,
   "acetic": null,
@@ -570,6 +571,8 @@
   },
   "aunt": null,
   "aura": null,
+  "aural": null,
+  "aurally": null,
   "aurora": null,
   "autumn": {
     "definition": "Traditionally the third of the four seasons, when deciduous trees lose their leaves; typically regarded as being from September 24 to December 22 in parts of the Northern Hemisphere, and the months of March, April and May in the Southern Hemisphere.",
@@ -1300,6 +1303,7 @@
   "carpi": null,
   "carrot": null,
   "carry": null,
+  "carryall": null,
   "cart": {
     "definition": "A small, open, wheeled vehicle, drawn or pushed by a person or animal, more often used for transporting goods than passengers.",
     "partOfSpeech": "noun"
@@ -1955,12 +1959,17 @@
   },
   "cult": null,
   "cultic": null,
+  "cultural": null,
+  "culturally": null,
   "curio": null,
+  "curl": null,
+  "curly": null,
   "curt": null,
   "curtain": {
     "definition": "A piece of cloth covering a window, bed, etc. to offer privacy and keep out light.",
     "partOfSpeech": "noun"
   },
+  "curtly": null,
   "cute": null,
   "cutout": null,
   "cutup": null,
@@ -6355,6 +6364,7 @@
   },
   "rattail": null,
   "rattan": null,
+  "rattly": null,
   "rattrap": null,
   "ratty": {
     "definition": "Similar to a rat; ratlike.",
@@ -6506,6 +6516,8 @@
   "running": null,
   "runout": null,
   "runt": null,
+  "rural": null,
+  "rurally": null,
   "tabard": {
     "definition": "A silk banner attached to a bugle or trumpet.",
     "partOfSpeech": "noun"
@@ -6651,6 +6663,7 @@
     "definition": "A red compound deposited during wine making; mostly potassium hydrogen tartrate - a source of cream of tartar.",
     "partOfSpeech": "noun"
   },
+  "tartly": null,
   "tatami": {
     "definition": "Straw matting, in a standard size, used as a floor covering in Japanese houses",
     "partOfSpeech": "noun"
@@ -7144,6 +7157,7 @@
   },
   "trout": null,
   "troy": null,
+  "truly": null,
   "tuba": {
     "definition": "A large brass musical instrument, usually in the bass range, played through a vibration of the lips upon the mouthpiece and fingering of the keys.",
     "partOfSpeech": "noun"
@@ -7220,6 +7234,7 @@
   "ukulele": null,
   "ulna": null,
   "ulnae": null,
+  "ultra": null,
   "ululate": null,
   "umlaut": null,
   "umpteen": null,

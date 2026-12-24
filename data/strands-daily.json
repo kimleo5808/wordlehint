@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:06:10.506Z",
+  "lastUpdated": "2026-12-24T05:06:13.671Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25700,6 +25700,31 @@
         "DACYDI",
         "UTINTW",
         "CKSARO"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "id": 1027,
+      "editor": "Tracy Bennett",
+      "clue": "The best things in life",
+      "spangram": "SIMPLEGIFTS",
+      "themeWords": [
+        "CHEER",
+        "HUGS",
+        "LAUGHTER",
+        "LISTENING",
+        "SUPPORT",
+        "TIME"
+      ],
+      "board": [
+        "UGHTGS",
+        "ALREUH",
+        "SIMPLE",
+        "ILRHCG",
+        "SEEIMI",
+        "TGSTEF",
+        "ENUPPT",
+        "NITROS"
       ]
     }
   ]
