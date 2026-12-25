@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T05:06:13.029Z",
+  "lastUpdated": "2026-12-25T05:06:08.265Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60768,6 +60768,53 @@
             "LITTLE",
             "SAINT",
             "🎅🏻"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": 1294,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "NEGATIVE PREFIXES",
+          "words": [
+            "ANTI",
+            "DIS",
+            "NON",
+            "UN"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "MOVE UP AND DOWN",
+          "words": [
+            "BOB",
+            "BOP",
+            "BOUNCE",
+            "NOD"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "KINDS OF JEANS",
+          "words": [
+            "BLUE",
+            "BOYFRIEND",
+            "MOM",
+            "SKINNY"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "UNIT OF A POTATO-BASED SNACK",
+          "words": [
+            "CHIP",
+            "FRY",
+            "SKIN",
+            "TOT"
           ]
         }
       ]

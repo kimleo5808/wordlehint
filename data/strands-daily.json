@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T05:06:13.671Z",
+  "lastUpdated": "2026-12-25T05:06:08.896Z",
   "puzzles": [
     {
       "date": "2024-03-04",
@@ -25725,6 +25725,31 @@
         "TGSTEF",
         "ENUPPT",
         "NITROS"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": 1028,
+      "editor": "Tracy Bennett",
+      "clue": "Do you want ...",
+      "spangram": "TOBUILDASNOWMAN",
+      "themeWords": [
+        "BEANIE",
+        "CARROT",
+        "COAL",
+        "SCARF",
+        "STICKS",
+        "STONES"
+      ],
+      "board": [
+        "RFOBEI",
+        "ATCAUN",
+        "CSRIEA",
+        "TRLNBS",
+        "ODESAK",
+        "CANTMC",
+        "OSOSWI",
+        "ALNOST"
       ]
     }
   ]

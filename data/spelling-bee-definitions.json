@@ -17,6 +17,7 @@
     "definition": "In bed, or on the bed; confined to bed.",
     "partOfSpeech": "adverb"
   },
+  "abiding": null,
   "abloom": null,
   "ably": null,
   "aboard": {
@@ -113,6 +114,7 @@
     "definition": "A person who is addicted, especially to a harmful drug",
     "partOfSpeech": "noun"
   },
+  "adding": null,
   "addition": null,
   "addle": null,
   "addled": null,
@@ -193,6 +195,7 @@
   },
   "aide": null,
   "aided": null,
+  "aiding": null,
   "ailed": null,
   "ailing": null,
   "aimed": null,
@@ -611,6 +614,7 @@
     "definition": "To make the characteristic cry of a sheep.",
     "partOfSpeech": "verb"
   },
+  "baaing": null,
   "baba": {
     "definition": "A kind of sponge cake soaked in rum-flavoured syrup.",
     "partOfSpeech": "noun"
@@ -620,6 +624,8 @@
     "partOfSpeech": "noun"
   },
   "baboon": null,
+  "baby": null,
+  "babying": null,
   "baccarat": {
     "definition": "A card game resembling chemin de fer with many forms - usually entailing the player(s) betting against two or three hands dealt - also bearing some similarities to blackjack.",
     "partOfSpeech": "noun"
@@ -644,6 +650,7 @@
     "definition": "To mark or distinguish with a badge.",
     "partOfSpeech": "verb"
   },
+  "badging": null,
   "badly": null,
   "baggage": {
     "definition": "(usually uncountable) Luggage; traveling equipment",
@@ -653,6 +660,7 @@
     "definition": "To put into a bag.",
     "partOfSpeech": "verb"
   },
+  "bagging": null,
   "baggy": null,
   "baht": null,
   "bail": null,
@@ -690,6 +698,7 @@
     "definition": "To apply a bandage to something.",
     "partOfSpeech": "verb"
   },
+  "bandaging": null,
   "bandana": {
     "definition": "A large kerchief, usually colourful and used either as headgear or as a handkerchief, neckerchief, bikini, or sweatband.",
     "partOfSpeech": "noun"
@@ -702,6 +711,9 @@
     "definition": "To fasten with a band.",
     "partOfSpeech": "verb"
   },
+  "banding": null,
+  "bandy": null,
+  "bandying": null,
   "bane": {
     "definition": "A cause of misery or death.",
     "partOfSpeech": "noun"
@@ -714,10 +726,12 @@
     "definition": "To make sudden loud noises, and often repeatedly, especially by exploding or hitting something.",
     "partOfSpeech": "verb"
   },
+  "banging": null,
   "banned": {
     "definition": "To summon; to call out.",
     "partOfSpeech": "verb"
   },
+  "banning": null,
   "bantam": null,
   "banyan": null,
   "baobab": {
@@ -757,6 +771,7 @@
     "definition": "A unit of data transmission symbol rate; the number of signalling events per second.",
     "partOfSpeech": "noun"
   },
+  "baying": null,
   "beach": null,
   "bead": {
     "definition": "Prayer, later especially with a rosary.",
@@ -1986,6 +2001,7 @@
     "definition": "To press lightly in a repetitive motion with a soft object without rubbing.",
     "partOfSpeech": "verb"
   },
+  "dabbing": null,
   "daddy": null,
   "daft": null,
   "daily": null,
@@ -3139,8 +3155,10 @@
   "funnel": null,
   "funneled": null,
   "gabbed": null,
+  "gabbing": null,
   "gabby": null,
   "gadded": null,
+  "gadding": null,
   "gadget": null,
   "gaga": {
     "definition": "Mentally senile.",
@@ -5257,6 +5275,7 @@
     "partOfSpeech": "noun"
   },
   "nabbed": null,
+  "nabbing": null,
   "nabob": null,
   "nacelle": {
     "definition": "A separate streamlined enclosure mounted on an aircraft to house an engine, cargo, or crew.",
@@ -5270,6 +5289,7 @@
   "nadir": null,
   "nagged": null,
   "nagging": null,
+  "naggy": null,
   "naiad": null,
   "naif": {
     "definition": "One who is naive.",
@@ -5294,6 +5314,7 @@
     "definition": "A child's nurse.",
     "partOfSpeech": "noun"
   },
+  "nannying": null,
   "nanobot": null,
   "napalm": null,
   "nape": null,
@@ -7663,6 +7684,7 @@
     "definition": "A rough, coarse, loud or uncouth person; yokel; lout.",
     "partOfSpeech": "noun"
   },
+  "yang": null,
   "yappy": null,
   "yeah": null,
   "yecch": null,

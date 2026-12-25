@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T05:06:14.444Z",
+  "lastUpdated": "2026-12-25T05:06:09.667Z",
   "puzzles": [
     {
       "date": "2024-01-01",
@@ -69739,6 +69739,75 @@
         "tautly",
         "truly",
         "ultra"
+      ],
+      "editor": "Sam Ezersky"
+    },
+    {
+      "date": "2026-12-26",
+      "id": 27274,
+      "centerLetter": "a",
+      "outerLetters": [
+        "b",
+        "d",
+        "g",
+        "i",
+        "n",
+        "y"
+      ],
+      "pangrams": [
+        "bandying"
+      ],
+      "answers": [
+        "abiding",
+        "adding",
+        "again",
+        "aging",
+        "aiding",
+        "angina",
+        "baaing",
+        "baba",
+        "baby",
+        "babying",
+        "badging",
+        "bagging",
+        "baggy",
+        "banana",
+        "band",
+        "bandaging",
+        "bandana",
+        "bandanna",
+        "banding",
+        "bandy",
+        "bandying",
+        "bang",
+        "banging",
+        "banning",
+        "banyan",
+        "baying",
+        "dabbing",
+        "daddy",
+        "dandy",
+        "dang",
+        "dyad",
+        "gabbing",
+        "gabby",
+        "gadding",
+        "gaga",
+        "gagging",
+        "gain",
+        "gaining",
+        "gang",
+        "ganging",
+        "naan",
+        "nabbing",
+        "nada",
+        "nagging",
+        "naggy",
+        "naiad",
+        "nana",
+        "nanny",
+        "nannying",
+        "yang"
       ],
       "editor": "Sam Ezersky"
     }
