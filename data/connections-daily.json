@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T05:06:08.265Z",
+  "lastUpdated": "2026-12-26T05:06:09.319Z",
   "puzzles": [
     {
       "date": "2023-06-12",
@@ -60815,6 +60815,53 @@
             "FRY",
             "SKIN",
             "TOT"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": 1295,
+      "editor": "Wyna Liu",
+      "groups": [
+        {
+          "level": 0,
+          "name": "TOUGH SITUATION",
+          "words": [
+            "FIX",
+            "JAM",
+            "PICKLE",
+            "SCRAPE"
+          ]
+        },
+        {
+          "level": 1,
+          "name": "SEEN AROUND A FIREPLACE",
+          "words": [
+            "GRATE",
+            "LOG",
+            "POKER",
+            "SCREEN"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "THINGS A DJ MIGHT DO",
+          "words": [
+            "LOOP",
+            "MIX",
+            "SAMPLE",
+            "SCRATCH"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "ENDING IN BINDING MATERIALS",
+          "words": [
+            "AMICABLE",
+            "EUROPE",
+            "HAYWIRE",
+            "RECORD"
           ]
         }
       ]

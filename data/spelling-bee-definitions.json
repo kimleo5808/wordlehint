@@ -145,6 +145,9 @@
     "partOfSpeech": "noun"
   },
   "adrift": null,
+  "adulate": null,
+  "adulated": null,
+  "adult": null,
   "advance": null,
   "advanced": null,
   "advice": null,
@@ -2249,6 +2252,8 @@
     "definition": "A card with two pips, one of four in a standard deck of playing cards.",
     "partOfSpeech": "noun"
   },
+  "devalue": null,
+  "devalued": null,
   "deviance": null,
   "device": null,
   "devil": null,
@@ -2828,6 +2833,8 @@
   "etude": null,
   "evade": null,
   "evaded": null,
+  "evaluate": null,
+  "evaluated": null,
   "even": {
     "definition": "(diminutive) An even number.",
     "partOfSpeech": "noun"
@@ -7257,6 +7264,7 @@
   "ulnae": null,
   "ultra": null,
   "ululate": null,
+  "ululated": null,
   "umlaut": null,
   "umpteen": null,
   "umpteenth": null,
@@ -7392,6 +7400,9 @@
     "definition": "Pertaining to, contained in, or obtained from urine.",
     "partOfSpeech": "adjective"
   },
+  "uvea": null,
+  "uvula": null,
+  "uvulae": null,
   "vacated": null,
   "vaccine": null,
   "vagal": {
@@ -7426,6 +7437,10 @@
   },
   "validly": null,
   "valor": null,
+  "valuate": null,
+  "valuated": null,
+  "value": null,
+  "valued": null,
   "vamp": null,
   "vamping": null,
   "vanilla": {
@@ -7441,6 +7456,8 @@
     "partOfSpeech": "noun"
   },
   "vaping": null,
+  "vault": null,
+  "vaulted": null,
   "vaxed": null,
   "vaxxed": null,
   "veep": {
@@ -7558,6 +7575,9 @@
   "vote": null,
   "voting": null,
   "votive": null,
+  "vulva": null,
+  "vulvae": null,
+  "vulval": null,
   "wail": null,
   "wait": null,
   "wall": null,
